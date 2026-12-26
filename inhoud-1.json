@@ -1,0 +1,3828 @@
+{
+  "versie": 2026122601,
+  "items": [
+    {
+      "id": "foliumzuur",
+      "soort": "kan",
+      "wie": "zij",
+      "van": 4,
+      "tot": 13,
+      "titel": "Elke dag foliumzuur",
+      "uitleg": "De arts of apotheker zegt welke dosis.",
+      "icoon": "pill",
+      "meer": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Foliumzuur is een vitamine die de baby in de eerste weken hard nodig heeft. Ze verkleint de kans op een open rug.",
+            "De gewone dosis is 400 microgram per dag, tot en met de eerste drie maanden. Sommige vrouwen hebben meer nodig. Dat beslist de arts."
+          ]
+        },
+        {
+          "soort": "ja",
+          "regels": [
+            "Begonnen na de positieve test? Start gewoon vandaag",
+            "Vraag ook naar vitamine D. Kind en Gezin raadt 10 microgram per dag aan, de hele zwangerschap lang"
+          ]
+        }
+      ],
+      "bronnen": [
+        {
+          "naam": "Kind en Gezin: gezond zwanger",
+          "url": "https://www.kindengezin.be/nl/thema/kinderwens/gezond-zwanger-worden"
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "soort": "kan",
+      "wie": "zij",
+      "van": 4,
+      "tot": 42,
+      "titel": "Lopen en fietsen",
+      "uitleg": "Als alles normaal verloopt. Ze moet nog in zinnen kunnen praten. Bespreek het bij de eerste controle.",
+      "icoon": "shoe",
+      "meer": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Bewegen is goed voor haar en kan geen kwaad voor de baby als alles normaal verloopt. Mik samen op ongeveer 150 minuten per week."
+          ]
+        },
+        {
+          "soort": "ja",
+          "regels": [
+            "Kan ze nog praten maar niet meer zingen, dan zit het tempo goed",
+            "Deed ze het al, dan mag ze meestal rustig verder doen"
+          ]
+        },
+        {
+          "soort": "let",
+          "regels": [
+            "Niet sporten als het erg warm is, en genoeg drinken"
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "**Stop en bel** bij bloedverlies, vochtverlies, pijn op de borst, duizeligheid of regelmatige samentrekkingen."
+          ]
+        }
+      ],
+      "bronnen": [
+        {
+          "naam": "Vlaamse overheid: zwangerschap en leefstijl",
+          "url": "https://www.departementzorg.be/nl/zwangerschap-en-leefstijl"
+        },
+        {
+          "naam": "NHS: bewegen (Engels)",
+          "url": "https://www.nhs.uk/pregnancy/keeping-well/exercise/"
+        }
+      ]
+    },
+    {
+      "id": "wandelen",
+      "soort": "kan",
+      "wie": "samen",
+      "van": 4,
+      "tot": 42,
+      "titel": "Samen wandelen",
+      "uitleg": "Elke dag een stukje. Helpt tegen rugpijn, stijfheid en slecht slapen.",
+      "icoon": "tree",
+      "meer": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Wandelen is de makkelijkste sport: geen materiaal nodig en je praat ondertussen bij. Ook korte stukjes tellen mee."
+          ]
+        },
+        {
+          "soort": "ja",
+          "regels": [
+            "Sta elk halfuur even recht als ze veel zit",
+            "Ga na het eten samen een blokje om",
+            "Stevige schoenen, water mee"
+          ]
+        }
+      ],
+      "bronnen": [
+        {
+          "naam": "Vlaamse overheid: zwangerschap en leefstijl",
+          "url": "https://www.departementzorg.be/nl/zwangerschap-en-leefstijl"
+        }
+      ]
+    },
+    {
+      "id": "vermoeid",
+      "soort": "kan",
+      "wie": "partner",
+      "van": 4,
+      "tot": 14,
+      "titel": "Neem taken over",
+      "uitleg": "Moe en misselijk zijn hoort bij de eerste weken. Kook geurloos, hou kleine hapjes klaar.",
+      "icoon": "pot",
+      "meer": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "In de eerste drie maanden werkt haar lichaam hard, ook al zie je nog niets. Moe en misselijk zijn is dan heel gewoon, en rusten helpt echt."
+          ]
+        },
+        {
+          "soort": "ja",
+          "regels": [
+            "Neem koken, boodschappen en afval over zonder dat ze het moet vragen",
+            "Leg iets droogs klaar voor het opstaan, zoals een cracker",
+            "Koud eten ruikt minder dan warm"
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "**Bel** als ze niets binnenhoudt, amper plast of erg duizelig is."
+          ]
+        }
+      ],
+      "bronnen": [
+        {
+          "naam": "NHS: moe en slapen (Engels)",
+          "url": "https://www.nhs.uk/pregnancy/common-symptoms/tiredness/"
+        }
+      ]
+    },
+    {
+      "id": "kattenbak",
+      "soort": "kan",
+      "wie": "partner",
+      "van": 4,
+      "tot": 42,
+      "titel": "De kattenbak is van jou",
+      "uitleg": "Wegens toxoplasmose. Doet ze het toch zelf: handschoenen aan en handen wassen.",
+      "icoon": "cat",
+      "meer": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Toxoplasmose is een infectie die via kattenuitwerpselen, aarde en rauw vlees komt. Voor haar is ze meestal onschuldig, maar de baby kan er ziek van worden.",
+            "Het bloedonderzoek toont of ze al beschermd is. De kat zelf mag gewoon blijven."
+          ]
+        },
+        {
+          "soort": "ja",
+          "regels": [
+            "Jij maakt de kattenbak elke dag schoon",
+            "Zij draagt handschoenen in de tuin",
+            "Was groenten en fruit goed en eet vlees goed gaar"
+          ]
+        }
+      ],
+      "bronnen": [
+        {
+          "naam": "Vlaamse overheid: toxoplasmose",
+          "url": "https://www.departementzorg.be/nl/faq/toxoplasmose-kattenziekte"
+        }
+      ]
+    },
+    {
+      "id": "rug",
+      "soort": "kan",
+      "wie": "partner",
+      "van": 8,
+      "tot": 42,
+      "titel": "Rug- en voetmassage",
+      "uitleg": "Hoe je dat doet, staat in de Gids.",
+      "icoon": "hand",
+      "meer": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "De buik trekt haar houding naar voren en de gewrichten worden losser. Daardoor krijgen veel vrouwen last van de rug of het bekken."
+          ]
+        },
+        {
+          "soort": "ja",
+          "regels": [
+            "Laat haar op de zij liggen of voorovergeleund zitten",
+            "Zacht beginnen en vragen wat goed voelt",
+            "De stappen staan in de Gids bij Massage"
+          ]
+        },
+        {
+          "soort": "nee",
+          "regels": [
+            "Niet hard duwen op de wervelkolom of de buik",
+            "Geen massage op een dikke, rode of pijnlijke kuit. **Bel** dan meteen"
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "Blijft de pijn, dan kan een kinesist helpen."
+          ]
+        }
+      ],
+      "bronnen": [
+        {
+          "naam": "UZ Leuven: kine tijdens en na de zwangerschap",
+          "url": "https://www.uzleuven.be/nl/zwangerschap/kinesitherapie"
+        }
+      ]
+    },
+    {
+      "id": "kracht",
+      "soort": "kan",
+      "wie": "zij",
+      "van": 14,
+      "tot": 42,
+      "titel": "Lichte krachttraining en yoga",
+      "uitleg": "Zittend, staand of op de zij in plaats van plat op de rug.",
+      "icoon": "dumb",
+      "meer": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Sterkere spieren vangen de groeiende buik beter op en helpen bij het herstel. Twee keer per week is een mooi doel."
+          ]
+        },
+        {
+          "soort": "ja",
+          "regels": [
+            "Lichte gewichten of een elastiek, met veel herhalingen",
+            "Yoga voor zwangeren",
+            "Rustig uitademen bij de inspanning"
+          ]
+        },
+        {
+          "soort": "nee",
+          "regels": [
+            "Niet persen of de adem inhouden",
+            "Niet langer dan enkele minuten plat op de rug"
+          ]
+        }
+      ],
+      "bronnen": [
+        {
+          "naam": "NHS: bewegen (Engels)",
+          "url": "https://www.nhs.uk/pregnancy/keeping-well/exercise/"
+        },
+        {
+          "naam": "Vlaamse overheid: zwangerschap en leefstijl",
+          "url": "https://www.departementzorg.be/nl/zwangerschap-en-leefstijl"
+        }
+      ]
+    },
+    {
+      "id": "hometrainer",
+      "soort": "kan",
+      "wie": "zij",
+      "van": 16,
+      "tot": 42,
+      "titel": "Liever hometrainer dan de weg op",
+      "uitleg": "Haar evenwicht verschuift. Binnen fietsen haalt het valrisico weg.",
+      "icoon": "bike",
+      "meer": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Met een grotere buik ligt haar evenwicht anders. Een val is dan het echte risico, niet het fietsen zelf."
+          ]
+        },
+        {
+          "soort": "ja",
+          "regels": [
+            "Op een hometrainer traint ze even goed, zonder valgevaar",
+            "Zet het zadel lager en het stuur hoger als de buik in de weg zit"
+          ]
+        },
+        {
+          "soort": "let",
+          "regels": [
+            "Toch buiten fietsen? Kies rustige wegen en droog weer, en stop zodra ze zich onzeker voelt"
+          ]
+        }
+      ],
+      "bronnen": [
+        {
+          "naam": "NHS: bewegen (Engels)",
+          "url": "https://www.nhs.uk/pregnancy/keeping-well/exercise/"
+        },
+        {
+          "naam": "Vlaamse overheid: zwangerschap en leefstijl",
+          "url": "https://www.departementzorg.be/nl/zwangerschap-en-leefstijl"
+        }
+      ]
+    },
+    {
+      "id": "schopjes",
+      "soort": "kan",
+      "wie": "samen",
+      "van": 20,
+      "tot": 42,
+      "titel": "Baby voelen bewegen",
+      "uitleg": "Bij een eerste kindje meestal vanaf week 20 à 22. Leer samen het gewone patroon kennen.",
+      "icoon": "foot",
+      "meer": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "De meeste vrouwen voelen de baby tussen week 16 en 24. Bij een eerste kindje is het vaak pas na week 20. Eerst lijkt het op borrelen of fladderen, later zijn het echte schopjes.",
+            "Er bestaat geen vast aantal. Het gaat om het gewone patroon van jullie baby."
+          ]
+        },
+        {
+          "soort": "let",
+          "regels": [
+            "Baby's bewegen niet minder op het einde. Dat is een fabel",
+            "Een toestelletje om thuis naar het hartje te luisteren, geeft valse zekerheid"
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "**Bel meteen**, ook 's nachts, als de baby minder of anders beweegt dan gewoonlijk. Nog niets gevoeld in week 24? Zeg het aan de vroedvrouw of arts."
+          ]
+        }
+      ],
+      "bronnen": [
+        {
+          "naam": "NHS: de baby voelen bewegen (Engels)",
+          "url": "https://www.nhs.uk/pregnancy/keeping-well/your-babys-movements/"
+        }
+      ]
+    },
+    {
+      "id": "kine",
+      "soort": "kan",
+      "wie": "zij",
+      "van": 26,
+      "tot": 40,
+      "titel": "Perinatale kine",
+      "uitleg": "Ademhaling, houding en bekkenbodem. Vaak gestart tussen week 26 en 29. Ga als partner eens mee.",
+      "icoon": "ball",
+      "meer": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Een kinesist leert haar ademen, bewegen en de bekkenbodem gebruiken. Dat helpt bij rugpijn, bij de bevalling en bij het herstel."
+          ]
+        },
+        {
+          "soort": "ja",
+          "regels": [
+            "Negen beurten per zwangerschap zijn terugbetaald, met een voorschrift",
+            "Ze mag ze verdelen voor en na de bevalling",
+            "Als partner leer je hoe je tijdens de weeën kan helpen"
+          ]
+        }
+      ],
+      "bronnen": [
+        {
+          "naam": "CM: perinatale kine",
+          "url": "https://www.cm.be/jonge-gezinnen/nl/thema/zwanger/voorbereiden-op-bevalling/de-zin-van-perinatale-kinesitherapie"
+        },
+        {
+          "naam": "UZ Leuven: kine tijdens en na de zwangerschap",
+          "url": "https://www.uzleuven.be/nl/zwangerschap/kinesitherapie"
+        }
+      ]
+    },
+    {
+      "id": "zij",
+      "soort": "kan",
+      "wie": "zij",
+      "van": 28,
+      "tot": 42,
+      "titel": "Op de zij inslapen",
+      "uitleg": "Links of rechts, ook bij een dutje. Wakker geworden op de rug? Gewoon terugdraaien.",
+      "icoon": "moon",
+      "meer": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Vanaf week 28 is inslapen op de zij het veiligst. Op de rug drukt de baarmoeder op grote bloedvaten, en dan krijgt de baby minder bloed."
+          ]
+        },
+        {
+          "soort": "ja",
+          "regels": [
+            "Links of rechts maakt niet uit",
+            "Een kussen tussen de knieën en onder de buik",
+            "Een kussen achter de rug helpt om niet weg te rollen"
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "Wakker geworden op de rug? Geen paniek. Draai gewoon terug op de zij."
+          ]
+        }
+      ],
+      "bronnen": [
+        {
+          "naam": "NHS: moe en slapen (Engels)",
+          "url": "https://www.nhs.uk/pregnancy/common-symptoms/tiredness/"
+        }
+      ]
+    },
+    {
+      "id": "perineum",
+      "soort": "kan",
+      "wie": "samen",
+      "van": 34,
+      "tot": 42,
+      "titel": "Perineummassage",
+      "uitleg": "Eén à twee keer per week, hooguit 5 minuten. Zij of de partner kan het doen.",
+      "icoon": "oil",
+      "meer": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Het perineum is de huid tussen vagina en anus. Zacht rekken in de laatste weken kan de kans op scheuren of een knip wat verkleinen."
+          ]
+        },
+        {
+          "soort": "ja",
+          "regels": [
+            "Vanaf week 34, één of twee keer per week",
+            "Hooguit 5 minuten, met schone handen en neutrale olie"
+          ]
+        },
+        {
+          "soort": "nee",
+          "regels": [
+            "Niet bij bloedverlies, een infectie, een laagliggende placenta of gebroken vliezen"
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "Vraag het eerst aan de vroedvrouw of arts. De stappen staan in de Gids bij Massage."
+          ]
+        }
+      ],
+      "bronnen": [
+        {
+          "naam": "Pregnancy, Birth and Baby: perineummassage (Engels)",
+          "url": "https://www.pregnancybirthbaby.org.au/labour-and-birth/preparing-for-birth/perineal-massage"
+        }
+      ]
+    },
+    {
+      "id": "colostrum",
+      "soort": "kan",
+      "wie": "zij",
+      "van": 36,
+      "tot": 42,
+      "titel": "Colostrum afkolven met de hand",
+      "uitleg": "Alleen na akkoord van de vroedvrouw. Niet bij bloedverlies, een laagliggende placenta of dreigende vroeggeboorte.",
+      "icoon": "milk",
+      "meer": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Colostrum is de eerste, dikke melk vol antistoffen. Soms is het handig om er al wat van klaar te hebben, bijvoorbeeld bij diabetes, een tweeling of een vroegere borstoperatie."
+          ]
+        },
+        {
+          "soort": "ja",
+          "regels": [
+            "Alleen met de hand, en alleen na akkoord van de vroedvrouw of arts",
+            "Vraag hoe je het bewaart en meeneemt"
+          ]
+        },
+        {
+          "soort": "nee",
+          "regels": [
+            "Niet voor week 37",
+            "Niet bij bloedverlies, een laagliggende placenta of dreigende vroeggeboorte"
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "Komt er niets? Dat zegt niets over de borstvoeding later. **Stop** bij samentrekkingen."
+          ]
+        }
+      ],
+      "bronnen": [
+        {
+          "naam": "AZ Turnhout: prenataal kolven (pdf)",
+          "url": "https://www.azturnhout.be/sites/default/files/infoland/export/adc46265-0298-4a62-9496-1f4e1ec1b64c/pati%C3%ABntenbrochure%20prenataal%20kolven.pdf?version=1774262818"
+        }
+      ]
+    },
+    {
+      "id": "vriezer",
+      "soort": "kan",
+      "wie": "partner",
+      "van": 34,
+      "tot": 42,
+      "titel": "Vul de vriezer",
+      "uitleg": "Kook dubbele porties voor de eerste weken thuis.",
+      "icoon": "snow",
+      "meer": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "De eerste weken met een baby is koken vaak te veel. Een volle vriezer is dan goud waard."
+          ]
+        },
+        {
+          "soort": "ja",
+          "regels": [
+            "Kook vanaf nu dubbel en vries porties in",
+            "Schrijf de datum en de inhoud erop",
+            "Kies dingen die je met één hand kan eten",
+            "Zeg ja als familie wil koken"
+          ]
+        }
+      ],
+      "bronnen": [
+        {
+          "naam": "Kind en Gezin: checklist zwangerschap (pdf)",
+          "url": "https://publicaties.vlaanderen.be/view-file/60634"
+        }
+      ]
+    },
+    {
+      "id": "alcohol",
+      "soort": "niet",
+      "wie": "zij",
+      "van": 4,
+      "tot": 42,
+      "titel": "Alcohol, roken en drugs",
+      "uitleg": "Ook geen kleine beetjes. Rook ook niet in haar buurt.",
+      "icoon": "wine",
+      "meer": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Alcohol, nicotine en drugs gaan via de navelstreng naar de baby. Er is geen hoeveelheid waarvan we zeker weten dat ze veilig is, dus nul is het eenvoudigst."
+          ]
+        },
+        {
+          "soort": "ja",
+          "regels": [
+            "Samen stoppen is makkelijker dan alleen",
+            "Hulp bij stoppen met roken: Tabakstop, 0800 111 00, gratis"
+          ]
+        },
+        {
+          "soort": "let",
+          "regels": [
+            "Dronk ze voor ze het wist? Dat overkomt veel vrouwen. Stop nu en vertel het gerust aan de arts"
+          ]
+        }
+      ],
+      "bronnen": [
+        {
+          "naam": "Gezondheid en Wetenschap: begeleiding van een zwangerschap",
+          "url": "https://www.gezondheidenwetenschap.be/richtlijnen/zwangerschapsbegeleiding"
+        }
+      ]
+    },
+    {
+      "id": "eten",
+      "soort": "niet",
+      "wie": "zij",
+      "van": 4,
+      "tot": 42,
+      "titel": "Rauw vlees, rauwe ei, rauwe melk",
+      "uitleg": "Ook geen voorverpakte gerookte of rauwe vis. Was groenten en fruit goed.",
+      "icoon": "egg",
+      "meer": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Rauw eten kan bacteriën of parasieten bevatten, zoals listeria, salmonella en toxoplasmose. Voor haar vaak een buikgriepje, voor de baby soms gevaarlijk."
+          ]
+        },
+        {
+          "soort": "ja",
+          "regels": [
+            "Vlees, vis en ei goed doorbakken",
+            "Kaas en melk: zoek het woord gepasteuriseerd",
+            "Groenten, fruit en kruiden goed wassen"
+          ]
+        },
+        {
+          "soort": "nee",
+          "regels": [
+            "Rauwe worst, filet americain, carpaccio, sushi met rauwe vis",
+            "Voorverpakte gerookte zalm",
+            "Tiramisu of mayonaise met rauwe ei"
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "In de Gids bij Eten zoek je elk product apart op."
+          ]
+        }
+      ],
+      "bronnen": [
+        {
+          "naam": "UZA: voedingsadvies",
+          "url": "https://www.uza.be/behandeling/voedingsadvies-gezond-zwanger"
+        },
+        {
+          "naam": "NHS: voeding (Engels)",
+          "url": "https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/"
+        }
+      ]
+    },
+    {
+      "id": "cafeine",
+      "soort": "niet",
+      "wie": "zij",
+      "van": 4,
+      "tot": 42,
+      "titel": "Meer dan 200 mg cafeïne per dag",
+      "uitleg": "Dat zijn ongeveer twee koppen koffie. Cola, thee en chocolade tellen mee.",
+      "icoon": "cup",
+      "meer": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Te veel cafeïne hangt samen met een grotere kans op een miskraam. Tot 200 mg per dag geldt als veilig genoeg."
+          ]
+        },
+        {
+          "soort": "let",
+          "regels": [
+            "Een kop oploskoffie: ongeveer 100 mg. Filterkoffie en koffie uit een bar bevatten vaak meer",
+            "Een kop thee: ongeveer 75 mg",
+            "Een blikje cola: ongeveer 40 mg",
+            "Energiedrank: ongeveer 80 mg per klein blikje, liever niet"
+          ]
+        },
+        {
+          "soort": "ja",
+          "regels": [
+            "Wissel af met decafeïné"
+          ]
+        }
+      ],
+      "bronnen": [
+        {
+          "naam": "NHS: voeding (Engels)",
+          "url": "https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/"
+        }
+      ]
+    },
+    {
+      "id": "warmte",
+      "soort": "niet",
+      "wie": "zij",
+      "van": 4,
+      "tot": 42,
+      "titel": "Sauna, hete jacuzzi en sporten in de hitte",
+      "uitleg": "Oververhitting is vooral in de eerste drie maanden een risico.",
+      "icoon": "sun",
+      "meer": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "In een sauna of hete jacuzzi kan haar lichaam de warmte niet kwijt. Een sterk gestegen lichaamstemperatuur kan schadelijk zijn, vooral in de eerste twaalf weken. Ze kan er ook van flauwvallen."
+          ]
+        },
+        {
+          "soort": "ja",
+          "regels": [
+            "Een gewoon warm bad mag, lauw tot aangenaam",
+            "Zwemmen is een fijn alternatief"
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "Koorts? Bel de arts voor advies."
+          ]
+        }
+      ],
+      "bronnen": [
+        {
+          "naam": "NHS: sauna en jacuzzi (Engels)",
+          "url": "https://www.nhs.uk/common-health-questions/pregnancy/is-it-safe-to-use-a-sauna-or-jacuzzi-if-i-am-pregnant/"
+        }
+      ]
+    },
+    {
+      "id": "max",
+      "soort": "niet",
+      "wie": "zij",
+      "van": 4,
+      "tot": 42,
+      "titel": "Tot het gaatje gaan",
+      "uitleg": "Geen wedstrijden of all-out intervallen.",
+      "icoon": "cupw",
+      "meer": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Stevig bewegen mag, uitputten niet. Haar hart werkt nu al harder, en bij oververhitting of een tekort aan zuurstof stopt het plezier."
+          ]
+        },
+        {
+          "soort": "ja",
+          "regels": [
+            "Hou het bij een tempo waarbij ze nog kan praten",
+            "Neem langere pauzes dan vroeger"
+          ]
+        },
+        {
+          "soort": "let",
+          "regels": [
+            "Is ze topsporter of traint ze heel intensief? Maak dan een plan met de arts of een sportkinesist"
+          ]
+        }
+      ],
+      "bronnen": [
+        {
+          "naam": "Vlaamse overheid: zwangerschap en leefstijl",
+          "url": "https://www.departementzorg.be/nl/zwangerschap-en-leefstijl"
+        },
+        {
+          "naam": "NHS: bewegen (Engels)",
+          "url": "https://www.nhs.uk/pregnancy/keeping-well/exercise/"
+        }
+      ]
+    },
+    {
+      "id": "pillen",
+      "soort": "niet",
+      "wie": "zij",
+      "van": 4,
+      "tot": 42,
+      "titel": "Medicijnen op eigen houtje",
+      "uitleg": "Ook geen ibuprofen, supplementen of kruiden zonder arts of apotheker.",
+      "icoon": "pill",
+      "meer": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Veel medicijnen bereiken ook de baby. Dat geldt ook voor wat je zonder voorschrift koopt, en voor kruiden en supplementen."
+          ]
+        },
+        {
+          "soort": "nee",
+          "regels": [
+            "Geen ibuprofen, aspirine of andere ontstekingsremmers op eigen houtje"
+          ]
+        },
+        {
+          "soort": "let",
+          "regels": [
+            "Neemt ze al medicijnen op voorschrift? Niet zomaar stoppen, dat kan ook gevaarlijk zijn. Bel eerst de arts"
+          ]
+        },
+        {
+          "soort": "ja",
+          "regels": [
+            "Zeg bij de apotheker altijd dat ze zwanger is",
+            "Bij pijn is paracetamol meestal de eerste keuze. Vraag de dosis"
+          ]
+        }
+      ],
+      "bronnen": [
+        {
+          "naam": "Gezondheid en Wetenschap: geneesmiddelen",
+          "url": "https://www.gezondheidenwetenschap.be/richtlijnen/gebruik-van-geneesmiddelen-tijdens-de-zwangerschap"
+        }
+      ]
+    },
+    {
+      "id": "val",
+      "soort": "niet",
+      "wie": "zij",
+      "van": 4,
+      "tot": 42,
+      "titel": "Contactsport, duiken en valsporten",
+      "uitleg": "Skiën, paardrijden, klimmen en dergelijke.",
+      "icoon": "mount",
+      "meer": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Een val of een klap op de buik kan de placenta beschadigen. Bij duiken kan de baby gasbelletjes in het bloed niet verwerken."
+          ]
+        },
+        {
+          "soort": "nee",
+          "regels": [
+            "Voetbal, hockey, vechtsport",
+            "Skiën, paardrijden, klimmen, mountainbiken",
+            "Diepzeeduiken"
+          ]
+        },
+        {
+          "soort": "ja",
+          "regels": [
+            "Zwemmen, wandelen, hometrainer en zwangerschapsyoga kunnen wel"
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "**Bel altijd** na een val of klap op de buik, ook als ze niets voelt."
+          ]
+        }
+      ],
+      "bronnen": [
+        {
+          "naam": "Vlaamse overheid: zwangerschap en leefstijl",
+          "url": "https://www.departementzorg.be/nl/zwangerschap-en-leefstijl"
+        },
+        {
+          "naam": "NHS: bewegen (Engels)",
+          "url": "https://www.nhs.uk/pregnancy/keeping-well/exercise/"
+        }
+      ]
+    },
+    {
+      "id": "plat",
+      "soort": "niet",
+      "wie": "zij",
+      "van": 14,
+      "tot": 42,
+      "titel": "Oefeningen plat op de rug",
+      "uitleg": "De baarmoeder drukt dan op een groot bloedvat.",
+      "icoon": "mat",
+      "meer": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Vanaf het tweede trimester drukt de baarmoeder op de rug op een groot bloedvat. Ze kan duizelig worden en de baby krijgt minder bloed."
+          ]
+        },
+        {
+          "soort": "ja",
+          "regels": [
+            "Doe de oefening zittend, staand, op de zij of op handen en knieën",
+            "Een schuine rugsteun werkt ook"
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "Even op de rug liggen voor een onderzoek is geen probleem."
+          ]
+        }
+      ],
+      "bronnen": [
+        {
+          "naam": "NHS: bewegen (Engels)",
+          "url": "https://www.nhs.uk/pregnancy/keeping-well/exercise/"
+        }
+      ]
+    },
+    {
+      "id": "tepels",
+      "soort": "niet",
+      "wie": "samen",
+      "van": 4,
+      "tot": 35,
+      "titel": "Tepelstimulatie en afkolven",
+      "uitleg": "Kan samentrekkingen uitlokken. Wacht tot week 36 à 37, in overleg.",
+      "icoon": "heart",
+      "meer": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Tepels prikkelen maakt oxytocine vrij. Dat hormoon laat ook de baarmoeder samentrekken."
+          ]
+        },
+        {
+          "soort": "ja",
+          "regels": [
+            "Gewoon vrijen en knuffelen mag bij een normale zwangerschap",
+            "Wachten met kolven tot week 37, en alleen na overleg"
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "**Bel** bij regelmatige samentrekkingen voor week 37."
+          ]
+        }
+      ],
+      "bronnen": [
+        {
+          "naam": "AZ Turnhout: prenataal kolven (pdf)",
+          "url": "https://www.azturnhout.be/sites/default/files/infoland/export/adc46265-0298-4a62-9496-1f4e1ec1b64c/pati%C3%ABntenbrochure%20prenataal%20kolven.pdf?version=1774262818"
+        }
+      ]
+    },
+    {
+      "id": "perivroeg",
+      "soort": "niet",
+      "wie": "samen",
+      "van": 4,
+      "tot": 33,
+      "titel": "Perineummassage",
+      "uitleg": "Nog niet. Beginnen kan vanaf week 34.",
+      "icoon": "oil",
+      "meer": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Voor week 34 wordt perineummassage afgeraden. Ze kan dan samentrekkingen of irritatie geven, en vroeger beginnen helpt niet beter."
+          ]
+        },
+        {
+          "soort": "ja",
+          "regels": [
+            "Bekkenbodemoefeningen kunnen nu al wel",
+            "Zet het vanaf week 34 op jullie lijstje"
+          ]
+        }
+      ],
+      "bronnen": [
+        {
+          "naam": "Pregnancy, Birth and Baby: perineummassage (Engels)",
+          "url": "https://www.pregnancybirthbaby.org.au/labour-and-birth/preparing-for-birth/perineal-massage"
+        }
+      ]
+    },
+    {
+      "id": "rugslaap",
+      "soort": "niet",
+      "wie": "zij",
+      "van": 28,
+      "tot": 42,
+      "titel": "Op de rug gaan slapen",
+      "uitleg": "Vanaf week 28 is inslapen op de zij veiliger voor de baby.",
+      "icoon": "moon",
+      "meer": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Onderzoek toont dat inslapen op de rug na week 28 meer kans geeft op doodgeboorte. Die kans blijft klein, en op de zij inslapen verlaagt ze."
+          ]
+        },
+        {
+          "soort": "ja",
+          "regels": [
+            "Begin elke slaap op de zij, ook een dutje",
+            "Leg een kussen achter de rug"
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "Wakker worden op de rug is niet erg. Draai je om en slaap verder."
+          ]
+        }
+      ],
+      "bronnen": [
+        {
+          "naam": "NHS: moe en slapen (Engels)",
+          "url": "https://www.nhs.uk/pregnancy/common-symptoms/tiredness/"
+        }
+      ]
+    },
+    {
+      "id": "arts",
+      "soort": "regel",
+      "wie": "zij",
+      "van": 4,
+      "tot": 10,
+      "titel": "Eerste afspraak en bloedafname",
+      "uitleg": "Bij de gynaecoloog, vroedvrouw of huisarts. Vraag ook naar toxoplasmose en CMV.",
+      "icoon": "clip",
+      "meer": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Bij de eerste afspraak wordt de zwangerschap bevestigd en krijgt ze een bloed- en urineonderzoek. De arts of vroedvrouw kijkt ook na of ze beschermd is tegen onder andere rodehond en toxoplasmose."
+          ]
+        },
+        {
+          "soort": "ja",
+          "regels": [
+            "Schrijf de eerste dag van haar laatste regels op",
+            "Neem een lijstje mee van medicijnen en ziektes in de familie",
+            "Zet jullie vragen in de app bij Agenda",
+            "Ga als partner mee"
+          ]
+        }
+      ],
+      "bronnen": [
+        {
+          "naam": "Gezondheid en Wetenschap: begeleiding van een zwangerschap",
+          "url": "https://www.gezondheidenwetenschap.be/richtlijnen/zwangerschapsbegeleiding"
+        }
+      ]
+    },
+    {
+      "id": "werk",
+      "soort": "regel",
+      "wie": "zij",
+      "van": 4,
+      "tot": 12,
+      "titel": "Werk bespreken",
+      "uitleg": "Tillen, nachtwerk, chemische stoffen, straling of contact met jonge kinderen (CMV): vraag wat nog kan.",
+      "icoon": "case",
+      "meer": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Zodra de werkgever het weet, is ze beter beschermd: tegen ontslag om de zwangerschap en tegen gevaarlijk werk. Ze mag ook afwezig zijn voor een zwangerschapsonderzoek dat niet buiten de uren kan."
+          ]
+        },
+        {
+          "soort": "ja",
+          "regels": [
+            "Geef een medisch attest af en vraag een bewijs van ontvangst",
+            "Vraag de arbeidsarts wat ze nog mag doen"
+          ]
+        },
+        {
+          "soort": "let",
+          "regels": [
+            "Werkt ze met kleine kinderen? Dan is CMV een aandachtspunt: vaak handen wassen en contact met speeksel en urine vermijden"
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "Zelfstandig? Dan geldt deze regeling niet. Bespreek zwaar of gevaarlijk werk met de arts."
+          ]
+        }
+      ],
+      "bronnen": [
+        {
+          "naam": "FOD Werk: moederschapsbescherming",
+          "url": "https://werk.belgie.be/nl/themas/welzijn-op-het-werk/werkorganisatie-en-bijzondere-werknemerscategorieen-0"
+        },
+        {
+          "naam": "Vlaamse overheid: CMV",
+          "url": "https://www.departementzorg.be/nl/infectieziekte/cytomegalovirusinfectie-cmv"
+        }
+      ]
+    },
+    {
+      "id": "griep",
+      "soort": "regel",
+      "wie": "zij",
+      "van": 4,
+      "tot": 14,
+      "titel": "Griepvaccin nagaan",
+      "uitleg": "Vooral als je in de herfst of winter zwanger bent. Vraag het aan de arts.",
+      "icoon": "spuit",
+      "meer": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Zwangere vrouwen worden sneller ernstig ziek van griep. Het vaccin beschermt haar, en via haar ook de baby in de eerste maanden."
+          ]
+        },
+        {
+          "soort": "ja",
+          "regels": [
+            "Kan in elke fase van de zwangerschap",
+            "Beste periode: half oktober tot eind november, later in de winter kan ook nog",
+            "Het ziekenfonds betaalt een groot deel terug"
+          ]
+        }
+      ],
+      "bronnen": [
+        {
+          "naam": "Vlaamse overheid: vaccinaties rond je zwangerschap",
+          "url": "https://www.departementzorg.be/nl/alles-over-vaccineren/vaccinaties-rond-je-zwangerschap"
+        }
+      ]
+    },
+    {
+      "id": "cm",
+      "soort": "regel",
+      "wie": "samen",
+      "van": 6,
+      "tot": 14,
+      "titel": "Zwangerschap melden bij je ziekenfonds",
+      "uitleg": "Vraag meteen naar kraamzorg, moederschapsrust en het geboorteverlof.",
+      "icoon": "card",
+      "meer": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Laat het ziekenfonds vroeg weten dat er een baby komt. Dan krijgen jullie de juiste papieren op tijd."
+          ]
+        },
+        {
+          "soort": "ja",
+          "regels": [
+            "Vraag welke geboortepremie en kraamzorg jullie krijgen",
+            "Vraag welk formulier nodig is voor de moederschapsrust",
+            "Vraag hoe de baby straks ingeschreven wordt"
+          ]
+        }
+      ],
+      "bronnen": [
+        {
+          "naam": "CM: zwanger en geboorte",
+          "url": "https://cm.be/faq-zwanger-geboorte"
+        }
+      ]
+    },
+    {
+      "id": "opvang",
+      "soort": "regel",
+      "wie": "samen",
+      "van": 6,
+      "tot": 16,
+      "titel": "Kinderopvang zoeken",
+      "uitleg": "Vroeg beginnen loont.",
+      "icoon": "home",
+      "meer": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "In veel gemeenten zijn er wachtlijsten, dus vroeg zoeken geeft meer keuze. Een onthaalouder is kleiner en huiselijker, een crèche heeft vaak ruimere uren."
+          ]
+        },
+        {
+          "soort": "ja",
+          "regels": [
+            "Bel het lokaal loket kinderopvang van jullie gemeente",
+            "Ga kijken en vraag naar uren, prijs en vakantiedagen",
+            "Vraag of de prijs van jullie inkomen afhangt"
+          ]
+        }
+      ],
+      "bronnen": [
+        {
+          "naam": "Kind en Gezin: aanbod tijdens de zwangerschap",
+          "url": "https://www.kindengezin.be/nl/kind-en-gezin-diensten/aanbod-zwangerschap"
+        }
+      ]
+    },
+    {
+      "id": "echo1",
+      "soort": "regel",
+      "wie": "samen",
+      "van": 11,
+      "tot": 14,
+      "titel": "Eerste grote echo",
+      "uitleg": "Rond week 12. Ga samen. Zet daarna de juiste datum bij Agenda.",
+      "icoon": "echo",
+      "meer": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Rond week 12 ziet de arts de baby voor het eerst helemaal. De echo toont hoe ver de zwangerschap is, of het er één of meer zijn, en meet de nekplooi."
+          ]
+        },
+        {
+          "soort": "ja",
+          "regels": [
+            "Pas daarna de uitgerekende datum aan bij Agenda",
+            "Vraag of je een beeld mag meenemen"
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "Een echo ziet veel, maar niet alles."
+          ]
+        }
+      ],
+      "bronnen": [
+        {
+          "naam": "UZA: echografie tijdens de zwangerschap",
+          "url": "https://www.uza.be/nl/zorgaanbod/echografie-tijdens-de-zwangerschap"
+        },
+        {
+          "naam": "UZ Gent: onderzoeken tijdens de zwangerschap",
+          "url": "https://www.uzgent.be/welke-onderzoeken-komen-aan-bod-tijdens-zwangerschapsconsultaties"
+        }
+      ]
+    },
+    {
+      "id": "nipt",
+      "soort": "regel",
+      "wie": "zij",
+      "van": 12,
+      "tot": 16,
+      "titel": "NIPT",
+      "uitleg": "Bloedtest vanaf week 12. Vrije keuze, bespreek vooraf wat jullie willen weten.",
+      "icoon": "spuit",
+      "meer": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Voor de NIPT neemt men bloed af bij haar. Daarin zitten stukjes erfelijk materiaal van de placenta. De test schat de kans op het syndroom van Down, Edwards en Patau.",
+            "Kan vanaf week 12 en is grotendeels terugbetaald."
+          ]
+        },
+        {
+          "soort": "let",
+          "regels": [
+            "Het is een screening, geen diagnose. Een afwijkend resultaat wordt altijd nog bevestigd met een ander onderzoek"
+          ]
+        },
+        {
+          "soort": "ja",
+          "regels": [
+            "Praat vooraf: wat willen we weten, en wat doen we ermee?",
+            "Niet doen is ook een goede keuze"
+          ]
+        }
+      ],
+      "bronnen": [
+        {
+          "naam": "UZ Gent: NIPT (pdf)",
+          "url": "https://www.uzgent.be/sites/default/files/2023-12/nip-test.pdf"
+        }
+      ]
+    },
+    {
+      "id": "tandarts",
+      "soort": "regel",
+      "wie": "zij",
+      "van": 14,
+      "tot": 27,
+      "titel": "Controle bij de tandarts",
+      "uitleg": "Door de hormonen bloedt en ontsteekt tandvlees sneller. Maak nu een afspraak en zeg erbij dat ze zwanger is.",
+      "icoon": "tooth",
+      "meer": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Door de hormonen zwelt het tandvlees sneller op en bloedt het makkelijker. Ook gaatjes komen vaker voor, zeker bij veel braken of kleine hapjes.",
+            "De maanden 4 tot 6 zijn het comfortabelst voor een controle: ze is minder misselijk en de buik zit nog niet in de weg."
+          ]
+        },
+        {
+          "soort": "ja",
+          "regels": [
+            "Zeg dat ze zwanger is, dan houdt de tandarts rekening met foto's en medicijnen",
+            "Een plaatselijke verdoving mag",
+            "Na het braken: spoelen met water en een halfuur wachten met poetsen"
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "**Wacht niet** bij pijn, zwelling of een ontsteking. Bel dan meteen."
+          ]
+        }
+      ],
+      "bronnen": [
+        {
+          "naam": "Kind en Gezin: checklist zwangerschap (pdf)",
+          "url": "https://publicaties.vlaanderen.be/view-file/60634"
+        }
+      ]
+    },
+    {
+      "id": "startbedrag",
+      "soort": "regel",
+      "wie": "samen",
+      "van": 22,
+      "tot": 32,
+      "titel": "Startbedrag Groeipakket aanvragen",
+      "uitleg": "Zo word je ook aangemeld voor het startgesprek met Kind en Gezin.",
+      "icoon": "coin",
+      "meer": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Het startbedrag is een eenmalig bedrag van de Vlaamse overheid voor elk kind. Je vraagt het aan bij een uitbetaler van het Groeipakket, vanaf ongeveer vier maanden voor de uitgerekende datum."
+          ]
+        },
+        {
+          "soort": "ja",
+          "regels": [
+            "Kies een uitbetaler, bijvoorbeeld FONS",
+            "Vraag de arts of vroedvrouw een attest met de uitgerekende datum. Dat kan pas na vijf maanden zwangerschap",
+            "Het geld komt ten vroegste twee maanden voor de uitgerekende datum"
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "Vergeten? Het kan nog tot vijf jaar na de geboorte."
+          ]
+        }
+      ],
+      "bronnen": [
+        {
+          "naam": "Vlaamse overheid: je verwacht een kind",
+          "url": "https://www.vlaanderen.be/vlaams-groeipakket/je-verwacht-een-kind"
+        }
+      ]
+    },
+    {
+      "id": "kraam",
+      "soort": "regel",
+      "wie": "samen",
+      "van": 14,
+      "tot": 28,
+      "titel": "Kraamzorg en vroedvrouw vastleggen",
+      "uitleg": "Vraag je ziekenfonds en hospitalisatieverzekering wat ze terugbetalen.",
+      "icoon": "home",
+      "meer": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "De vroedvrouw komt thuis kijken naar mama en baby. Kraamzorg helpt met de verzorging en in het huishouden. Goede mensen zijn vaak vroeg volgeboekt."
+          ]
+        },
+        {
+          "soort": "ja",
+          "regels": [
+            "Spreek nu al een vroedvrouw af voor de eerste dagen thuis",
+            "Vraag het ziekenfonds hoeveel uren kraamzorg jullie krijgen",
+            "Kijk na wat de hospitalisatieverzekering betaalt"
+          ]
+        }
+      ],
+      "bronnen": [
+        {
+          "naam": "Kind en Gezin: checklist zwangerschap (pdf)",
+          "url": "https://publicaties.vlaanderen.be/view-file/60634"
+        },
+        {
+          "naam": "CM: zwanger en geboorte",
+          "url": "https://cm.be/faq-zwanger-geboorte"
+        }
+      ]
+    },
+    {
+      "id": "voorschrift",
+      "soort": "regel",
+      "wie": "zij",
+      "van": 18,
+      "tot": 30,
+      "titel": "Voorschrift voor negen kinebeurten",
+      "uitleg": "Terugbetaald voor en na de bevalling samen. Laat er enkele over voor erna.",
+      "icoon": "clip",
+      "meer": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Met een voorschrift krijgt ze per zwangerschap negen beurten perinatale kine terugbetaald. Ze kiest zelf hoeveel voor en hoeveel na de bevalling."
+          ]
+        },
+        {
+          "soort": "ja",
+          "regels": [
+            "Er zit een voorschrift in het zwangerschapsboekje van Kind en Gezin",
+            "Hou er enkele over voor na de geboorte, voor de bekkenbodem"
+          ]
+        },
+        {
+          "soort": "let",
+          "regels": [
+            "Blijft ze pijn of urineverlies houden? Vraag dan of gewone kine ook kan"
+          ]
+        }
+      ],
+      "bronnen": [
+        {
+          "naam": "CM: perinatale kine",
+          "url": "https://www.cm.be/jonge-gezinnen/nl/thema/zwanger/voorbereiden-op-bevalling/de-zin-van-perinatale-kinesitherapie"
+        }
+      ]
+    },
+    {
+      "id": "echo2",
+      "soort": "regel",
+      "wie": "samen",
+      "van": 20,
+      "tot": 23,
+      "titel": "Structurele echo",
+      "uitleg": "Rond week 20 à 22.",
+      "icoon": "echo",
+      "meer": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Dit is de uitgebreidste echo. De arts bekijkt het hart, de hersenen, de rug, de nieren, armen en benen, en waar de placenta ligt."
+          ]
+        },
+        {
+          "soort": "ja",
+          "regels": [
+            "Reken op wat meer tijd",
+            "Willen jullie het geslacht niet weten? Zeg het op voorhand"
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "Moet er iets opnieuw bekeken worden, dan is dat vaak gewoon omdat de baby niet goed lag."
+          ]
+        }
+      ],
+      "bronnen": [
+        {
+          "naam": "UZA: echografie tijdens de zwangerschap",
+          "url": "https://www.uza.be/nl/zorgaanbod/echografie-tijdens-de-zwangerschap"
+        },
+        {
+          "naam": "UZ Gent: onderzoeken tijdens de zwangerschap",
+          "url": "https://www.uzgent.be/welke-onderzoeken-komen-aan-bod-tijdens-zwangerschapsconsultaties"
+        }
+      ]
+    },
+    {
+      "id": "suiker",
+      "soort": "regel",
+      "wie": "zij",
+      "van": 24,
+      "tot": 28,
+      "titel": "Suikertest",
+      "uitleg": "Test op zwangerschapsdiabetes.",
+      "icoon": "cup",
+      "meer": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Hormonen maken haar lichaam minder gevoelig voor insuline. Soms stijgt de bloedsuiker dan te veel. Je merkt dat meestal niet, daarom wordt iedereen getest.",
+            "Ze drinkt een suikerdrankje en na een uur wordt bloed genomen. Voor de korte test moet ze niet nuchter zijn."
+          ]
+        },
+        {
+          "soort": "let",
+          "regels": [
+            "Te hoog? Dan volgt een langere test, wel nuchter",
+            "Zwangerschapsdiabetes is geen fout van haar. Met voeding, beweging en soms insuline is het goed te regelen"
+          ]
+        },
+        {
+          "soort": "ja",
+          "regels": [
+            "Neem iets te lezen en iets te eten mee voor achteraf"
+          ]
+        }
+      ],
+      "bronnen": [
+        {
+          "naam": "UZ Leuven: zwangerschapsdiabetes",
+          "url": "https://www.uzleuven.be/nl/zwangerschapsdiabetes"
+        }
+      ]
+    },
+    {
+      "id": "kinkhoest",
+      "soort": "regel",
+      "wie": "samen",
+      "van": 24,
+      "tot": 32,
+      "titel": "Vaccin tegen kinkhoest",
+      "uitleg": "Voor haar. Laat als partner en grootouders ook jullie bescherming nakijken.",
+      "icoon": "spuit",
+      "meer": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Kinkhoest is voor een pasgeboren baby erg gevaarlijk, en zelf kan hij pas vanaf 8 weken een vaccin krijgen. Zij maakt nu antistoffen aan en geeft die door."
+          ]
+        },
+        {
+          "soort": "ja",
+          "regels": [
+            "Tussen week 24 en 32, bij elke zwangerschap opnieuw",
+            "Het vaccin is gratis bij de huisarts of vroedvrouw",
+            "Partner en grootouders: elke tien jaar een herhaling"
+          ]
+        }
+      ],
+      "bronnen": [
+        {
+          "naam": "Vlaamse overheid: kinkhoest",
+          "url": "https://www.departementzorg.be/nl/infectieziekte/pertussis-kinkhoest"
+        },
+        {
+          "naam": "Vlaamse overheid: vaccinaties rond je zwangerschap",
+          "url": "https://www.departementzorg.be/nl/alles-over-vaccineren/vaccinaties-rond-je-zwangerschap"
+        }
+      ]
+    },
+    {
+      "id": "rsv",
+      "soort": "regel",
+      "wie": "samen",
+      "van": 28,
+      "tot": 36,
+      "titel": "RSV-bescherming bespreken",
+      "uitleg": "Vaccin voor haar of antistoffen voor de baby. Terugbetaling hangt af van het seizoen waarin de baby komt.",
+      "icoon": "spuit",
+      "meer": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "RSV is een verkoudheidsvirus dat bij jonge baby's zware ademhalingsproblemen kan geven. Jullie kiezen één van twee manieren om te beschermen."
+          ]
+        },
+        {
+          "soort": "ja",
+          "regels": [
+            "Een vaccin voor haar, tussen week 28 en 36, als de baby tussen oktober en maart komt",
+            "Of antistoffen voor de baby, met een prikje na de geboorte"
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "Beide werken goed en worden onder voorwaarden terugbetaald. Bespreek het op tijd met de arts."
+          ]
+        }
+      ],
+      "bronnen": [
+        {
+          "naam": "Vlaamse overheid: RSV",
+          "url": "https://www.departementzorg.be/nl/infectieziekte/respiratoir-syncytieel-virus-rsv"
+        },
+        {
+          "naam": "Vlaamse overheid: vaccinaties rond je zwangerschap",
+          "url": "https://www.departementzorg.be/nl/alles-over-vaccineren/vaccinaties-rond-je-zwangerschap"
+        }
+      ]
+    },
+    {
+      "id": "echo3",
+      "soort": "regel",
+      "wie": "samen",
+      "van": 29,
+      "tot": 33,
+      "titel": "Derde echo",
+      "uitleg": "Rond week 30 à 32. Ligging en groei.",
+      "icoon": "echo",
+      "meer": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "De arts kijkt hoe de baby groeit, hoe hij ligt, hoeveel vruchtwater er is en waar de placenta zit."
+          ]
+        },
+        {
+          "soort": "let",
+          "regels": [
+            "Ligt de baby nog met de billen naar beneden? Veel baby's draaien nog",
+            "Het geschatte gewicht kan er een stuk naast zitten"
+          ]
+        },
+        {
+          "soort": "ja",
+          "regels": [
+            "Vraag wat dit betekent voor de bevalling"
+          ]
+        }
+      ],
+      "bronnen": [
+        {
+          "naam": "UZA: echografie tijdens de zwangerschap",
+          "url": "https://www.uza.be/nl/zorgaanbod/echografie-tijdens-de-zwangerschap"
+        },
+        {
+          "naam": "UZ Gent: onderzoeken tijdens de zwangerschap",
+          "url": "https://www.uzgent.be/welke-onderzoeken-komen-aan-bod-tijdens-zwangerschapsconsultaties"
+        }
+      ]
+    },
+    {
+      "id": "rust",
+      "soort": "regel",
+      "wie": "zij",
+      "van": 28,
+      "tot": 36,
+      "titel": "Moederschapsrust aanvragen",
+      "uitleg": "Werkneemster: via je werkgever en ziekenfonds. Zelfstandige: via je ziekenfonds, tot 15 weken, waarvan 3 verplicht.",
+      "icoon": "moon",
+      "meer": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "**Werkneemster:** in totaal 15 weken. Minstens 1 week voor en 9 weken na de bevalling zijn verplicht. Ze bezorgt een attest aan de werkgever en aan het ziekenfonds.",
+            "**Zelfstandige:** 3 weken zijn verplicht, 1 voor en 2 na de bevalling. Sinds 1 juli 2026 kan ze daarbovenop tot 12 weken kiezen, ook halftijds."
+          ]
+        },
+        {
+          "soort": "let",
+          "regels": [
+            "Voor zelfstandigen hangen de laatste 3 weken af van het aantal gratis dienstencheques dat ze kiest"
+          ]
+        },
+        {
+          "soort": "ja",
+          "regels": [
+            "Vraag de formulieren bij het ziekenfonds",
+            "Vraag het sociaal verzekeringsfonds naar de vrijstelling van bijdragen"
+          ]
+        }
+      ],
+      "bronnen": [
+        {
+          "naam": "RIZIV: moederschapsrust voor zelfstandigen",
+          "url": "https://www.riziv.fgov.be/nl/thema-s/zwangerschap-en-geboorte/moederschap/moederschapsrust-voor-zelfstandigen"
+        },
+        {
+          "naam": "CM: zwanger en geboorte",
+          "url": "https://cm.be/faq-zwanger-geboorte"
+        }
+      ]
+    },
+    {
+      "id": "cheques",
+      "soort": "regel",
+      "wie": "zij",
+      "van": 30,
+      "tot": 38,
+      "titel": "Zelfstandig? Vraag dienstencheques na",
+      "uitleg": "Bij je sociaal verzekeringsfonds. Hoe meer weken rust je kiest, hoe minder cheques je krijgt.",
+      "icoon": "card",
+      "meer": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Een zelfstandige moeder heeft na de bevalling recht op gratis dienstencheques voor hulp in huis. Sinds 1 juli 2026 kiest ze zelf tussen meer cheques of meer rust."
+          ]
+        },
+        {
+          "soort": "let",
+          "regels": [
+            "105 cheques: tot 9 vrij te kiezen weken rust",
+            "70 cheques: tot 10 weken",
+            "35 cheques: tot 11 weken",
+            "Geen cheques: tot 12 weken"
+          ]
+        },
+        {
+          "soort": "ja",
+          "regels": [
+            "Vraag ze aan bij het sociaal verzekeringsfonds",
+            "Schrijf je vooraf in bij een dienstenchequebedrijf, want ook daar zijn wachtlijsten"
+          ]
+        }
+      ],
+      "bronnen": [
+        {
+          "naam": "RIZIV: moederschapsrust en dienstencheques",
+          "url": "https://www.riziv.fgov.be/nl/thema-s/zwangerschap-en-geboorte/moederschap/moederschapsrust-voor-zelfstandigen"
+        },
+        {
+          "naam": "Parentia: hoe vraag je ze aan?",
+          "url": "https://www.parentia.be/nl/gezinsadministratie/moederschapsrust-zelfstandigen-flexibel-dienstencheques"
+        }
+      ]
+    },
+    {
+      "id": "verlof",
+      "soort": "regel",
+      "wie": "partner",
+      "van": 28,
+      "tot": 38,
+      "titel": "Geboorteverlof plannen",
+      "uitleg": "20 dagen, op te nemen binnen 4 maanden na de geboorte. Werknemer: via je werkgever. Zelfstandige: bij je sociaal verzekeringsfonds, uiterlijk op het einde van het kwartaal na dat van de geboorte.",
+      "icoon": "heart",
+      "meer": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Vader of meemoeder krijgt 20 dagen, vrij te kiezen in de eerste vier maanden na de geboorte."
+          ]
+        },
+        {
+          "soort": "ja",
+          "regels": [
+            "**Werknemer:** verwittig je werkgever op tijd. De eerste 3 dagen betaalt hij, de rest vraag je aan bij je ziekenfonds",
+            "**Zelfstandige:** vraag het aan bij je sociaal verzekeringsfonds. Halve dagen kunnen ook",
+            "Spreid de dagen: niet alles in de eerste week"
+          ]
+        },
+        {
+          "soort": "let",
+          "regels": [
+            "Zelfstandig: de aanvraag moet binnen zijn voor het einde van het kwartaal na dat van de geboorte"
+          ]
+        }
+      ],
+      "bronnen": [
+        {
+          "naam": "RIZIV: geboorteverlof voor werknemers",
+          "url": "https://www.riziv.fgov.be/nl/thema-s/zwangerschap-en-geboorte/geboorteverlof-en-adoptieverlof/geboorteverlof-voor-werknemers"
+        },
+        {
+          "naam": "CM: geboorteverlof voor zelfstandigen",
+          "url": "https://cm.be/nl/diensten-en-voordelen/geboorteverlof-voor-zelfstandigen"
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "soort": "regel",
+      "wie": "samen",
+      "van": 30,
+      "tot": 37,
+      "titel": "Geboorteplan bespreken",
+      "uitleg": "Pijnstilling, houdingen, wat jij als partner doet.",
+      "icoon": "clip",
+      "meer": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Een geboorteplan is een kort blad met jullie wensen. Zo moet zij tijdens de weeën niets uitleggen, en kan jij het woord voeren."
+          ]
+        },
+        {
+          "soort": "ja",
+          "regels": [
+            "Welke pijnstilling wil ze, en wat liever niet?",
+            "Bad, bal, rechtop of op de zij?",
+            "Wie is erbij, en wie knipt de navelstreng door?",
+            "Huid op huid en borstvoeding?"
+          ]
+        },
+        {
+          "soort": "let",
+          "regels": [
+            "Hou het op één blad. Een bevalling loopt soms anders, en dan gaat veiligheid voor"
+          ]
+        }
+      ],
+      "bronnen": [
+        {
+          "naam": "CM: goed voorbereid naar het verloskwartier",
+          "url": "https://www.cm.be/jonge-gezinnen/nl/ontdek/goed-voorbereid-naar-het-verloskwartier"
+        },
+        {
+          "naam": "Vlaamse gynaecologen: tool voor geboortewensen",
+          "url": "https://vvog.be/betrouwbare-info-voor-vrouwen-en-partners/zwangerschap-en-bevalling/samenzwangerbe-inclusief-geboortewensen-tool"
+        }
+      ]
+    },
+    {
+      "id": "tas",
+      "soort": "regel",
+      "wie": "samen",
+      "van": 32,
+      "tot": 36,
+      "titel": "Ziekenhuistas en autostoel klaar",
+      "uitleg": "Neem ook identiteitskaarten en medische papieren mee.",
+      "icoon": "bag",
+      "meer": [
+        {
+          "soort": "ja",
+          "regels": [
+            "Identiteitskaarten van jullie allebei en haar bloedgroepkaart",
+            "Zwangerschapsboekje of dossier, geboorteplan en verzekeringspapieren",
+            "Voor haar: losse kleren, warme sokken, toiletgerief, voedingsbeha",
+            "Voor de baby: rompertjes, pakjes, een mutsje en een dekentje",
+            "Voor jou: iets te eten, een trui en een lader"
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "**De autostoel:** oefen vooraf hoe hij vastzit. Zonder stoel mag de baby niet mee in de auto. Zet hem nooit voor een airbag die aanstaat.",
+            "Vink alles af in de Gids bij De ziekenhuiskoffer. Elk ziekenhuis heeft ook een eigen lijst."
+          ]
+        }
+      ],
+      "bronnen": [
+        {
+          "naam": "UZA: bevallen, wat breng je mee?",
+          "url": "https://www.uza.be/nl/zorgaanbod/bevallen-in-het-uza"
+        }
+      ]
+    },
+    {
+      "id": "gbs",
+      "soort": "regel",
+      "wie": "zij",
+      "van": 35,
+      "tot": 37,
+      "titel": "Test op streptokokken B",
+      "uitleg": "Een wisser, tussen week 35 en 37.",
+      "icoon": "clip",
+      "meer": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Streptokokken B zijn bacteriën die veel gezonde vrouwen bij zich dragen zonder iets te merken. Bij de geboorte kunnen ze de baby soms ziek maken."
+          ]
+        },
+        {
+          "soort": "ja",
+          "regels": [
+            "De arts of vroedvrouw neemt een wisser van vagina en anus. Dat duurt even en doet geen pijn",
+            "Is de test positief, dan krijgt ze tijdens de bevalling antibiotica"
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "Het is geen soa en het heeft niets met hygiëne te maken. **Bel** wel meteen als de vliezen breken en ze drager is."
+          ]
+        }
+      ],
+      "bronnen": [
+        {
+          "naam": "UZ Gent: onderzoeken tijdens de zwangerschap",
+          "url": "https://www.uzgent.be/welke-onderzoeken-komen-aan-bod-tijdens-zwangerschapsconsultaties"
+        },
+        {
+          "naam": "Gezondheid en Wetenschap: begeleiding van een zwangerschap",
+          "url": "https://www.gezondheidenwetenschap.be/richtlijnen/zwangerschapsbegeleiding"
+        }
+      ]
+    },
+    {
+      "id": "route",
+      "soort": "regel",
+      "wie": "partner",
+      "van": 36,
+      "tot": 42,
+      "titel": "Bereikbaar blijven",
+      "uitleg": "Telefoon opgeladen, route gekend en iemand die je werk kan overnemen.",
+      "icoon": "car",
+      "meer": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "De laatste weken kan het elk moment beginnen. Meestal hebben jullie bij een eerste kindje uren de tijd, maar rust in je hoofd helpt."
+          ]
+        },
+        {
+          "soort": "ja",
+          "regels": [
+            "Rijd de weg één keer, en weet waar je 's nachts binnen moet",
+            "Hou minstens een halve tank of batterij",
+            "Zet het nummer van de materniteit in je gsm",
+            "Spreek af wie je werk en de huisdieren overneemt"
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "**Bel** de materniteit bij weeën om de 5 minuten gedurende een uur, bij vochtverlies, bloedverlies of als je twijfelt."
+          ]
+        }
+      ],
+      "bronnen": [
+        {
+          "naam": "UZ Leuven: verloop van de bevalling",
+          "url": "https://www.uzleuven.be/nl/gynaecologie-en-verloskunde/verloskunde/bevalling/verloop-van-de-bevalling"
+        }
+      ]
+    }
+  ],
+  "artikels": [
+    {
+      "id": 0,
+      "icoon": "pill",
+      "titel": "Week 4 tot 8: de eerste stappen",
+      "zoek": "",
+      "blokken": [
+        {
+          "soort": "ja",
+          "regels": [
+            "Neem elke dag foliumzuur.",
+            "Bel de gynaecoloog of vroedvrouw voor een eerste afspraak.",
+            "Stop met alcohol en roken. Laat medicijnen nakijken door de arts of apotheker.",
+            "Vertel het aan wie jullie willen. Er is geen verplicht moment."
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "Moe, misselijk of net bijna niets voelen: het kan allemaal."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "icoon": "clip",
+      "titel": "De eerste controle: wat gebeurt er?",
+      "zoek": "",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "De arts vraagt naar jullie gezondheid en familie, meet de bloeddruk en laat bloed en urine onderzoeken. Vaak volgt een echo. In het begin gebeurt die soms inwendig. Dat kan ongemakkelijk zijn, maar hoort geen pijn te doen."
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "Handig om te vragen:"
+          ]
+        },
+        {
+          "soort": "let",
+          "regels": [
+            "Wat is de uitgerekende datum?",
+            "Heb ik toxoplasmose of CMV gehad?",
+            "Mag ik blijven sporten en werken zoals nu?",
+            "Wie bel ik als er 's nachts iets is?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "icoon": "echo",
+      "titel": "Week 11 tot 14: echo en NIPT",
+      "zoek": "",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Bij de echo zie je de baby vaak voor het eerst echt bewegen. De NIPT is een bloedtest naar onder andere het downsyndroom. Ze is vrij te kiezen. Praat vooraf over wat jullie met een uitslag zouden doen."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "icoon": "foot",
+      "titel": "Week 14 tot 27: vaak de makkelijkste maanden",
+      "zoek": "",
+      "blokken": [
+        {
+          "soort": "ja",
+          "regels": [
+            "Rond week 20 kijkt de arts de baby uitgebreid na met een echo.",
+            "Een eerste kindje voel je meestal vanaf week 20 à 22.",
+            "Tussen week 24 en 28 volgt de suikertest, en tussen week 24 en 32 het vaccin tegen kinkhoest.",
+            "Leg kraamzorg, opvang en kine vast."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "icoon": "bag",
+      "titel": "Week 28 tot 40: klaarmaken",
+      "zoek": "",
+      "blokken": [
+        {
+          "soort": "ja",
+          "regels": [
+            "Slaap in op de zij.",
+            "Leer het gewone beweegpatroon van de baby kennen.",
+            "Bespreek het geboorteplan en pak de koffer.",
+            "Oefen samen de ademhaling."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "icoon": "car",
+      "titel": "Het begint: wanneer vertrekken?",
+      "zoek": "",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Echte weeën worden langer, sterker en regelmatiger, en gaan niet weg door te rusten."
+          ]
+        },
+        {
+          "soort": "let",
+          "regels": [
+            "Bel de materniteit als de weeën een uur lang om de 5 minuten komen, of vroeger als jullie ziekenhuis dat vraagt.",
+            "Vliezen gebroken? Bel altijd, ook zonder weeën.",
+            "Te veel pijn of niet meer op jullie gemak? Bellen mag."
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "Meteen bellen of vertrekken:"
+          ]
+        },
+        {
+          "soort": "nee",
+          "regels": [
+            "Groen of bruin vruchtwater",
+            "Helderrood bloedverlies",
+            "De baby beweegt minder",
+            "Weeën of vochtverlies voor week 37"
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "Voelt ze iets uit de vagina hangen nadat de vliezen gebroken zijn, bel dan 112."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "icoon": "cup",
+      "titel": "Misselijk en braken",
+      "zoek": "",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Heel gewoon, vooral in de eerste drie maanden. Kleine hapjes, iets droogs voor het opstaan en vaak kleine slokjes helpen."
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "**Bel** als ze niets binnenhoudt, amper plast of duizelig is."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "icoon": "moon",
+      "titel": "Heel moe",
+      "zoek": "",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Hoort erbij, zeker in het begin en op het einde. Rusten is geen luiheid."
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "**Bel** bij kortademigheid in rust, hartkloppingen of flauwvallen."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "icoon": "heart",
+      "titel": "Gespannen borsten",
+      "zoek": "",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Komt door de hormonen. Een goed passende beha zonder beugel helpt."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "icoon": "mat",
+      "titel": "Trekken in de onderbuik",
+      "zoek": "",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Lichte steken of trekken bij bewegen komt vaak van de groeiende baarmoeder."
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "**Bel** bij hevige pijn, pijn aan één kant, of pijn met bloedverlies of koorts."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "icoon": "oil",
+      "titel": "Een beetje bloedverlies",
+      "zoek": "",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Het komt vaker voor en loopt vaak goed af. Toch **altijd bellen**, ook bij een beetje."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "icoon": "shoe",
+      "titel": "Dikke voeten",
+      "zoek": "",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Vaak op het einde van de dag en bij warm weer. Leg de benen hoog en blijf bewegen."
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "**Bel** als gezicht of handen plots zwellen, of als één kuit dik en pijnlijk is."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "icoon": "egg",
+      "titel": "Zuurbranden en harde stoelgang",
+      "zoek": "",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "De spijsvertering gaat trager. Tips vind je bij Eten. Vraag de apotheker wat veilig is voor je iets neemt."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "icoon": "ball",
+      "titel": "Harde buik",
+      "zoek": "",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Af en toe een harde buik die weer ontspant, is gewoon later in de zwangerschap."
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "**Bel** als het regelmatig wordt of pijn doet voor week 37."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "icoon": "sun",
+      "titel": "Huilen of piekeren",
+      "zoek": "",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Stemmingen kunnen wisselen, bij allebei. Praat erover."
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "Duurt het langer dan twee weken, bel dan de huisarts of vroedvrouw. Bij gedachten aan zelfdoding: meteen 112."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "icoon": "cup",
+      "titel": "Misselijk",
+      "zoek": "",
+      "blokken": [
+        {
+          "soort": "ja",
+          "regels": [
+            "Eet vaak kleine beetjes: een cracker, toast of banaan.",
+            "Koud eten ruikt minder dan warm.",
+            "Neem kleine slokjes, verspreid over de dag.",
+            "Eet wat lukt. Gevarieerder eten komt later wel weer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "icoon": "sun",
+      "titel": "Zuurbranden",
+      "zoek": "",
+      "blokken": [
+        {
+          "soort": "ja",
+          "regels": [
+            "Eet kleinere maaltijden en niet vlak voor het slapen.",
+            "Mijd wat bij haar brandt: vet, pikant, koffie of zuur.",
+            "Slaap met het hoofdeinde wat hoger."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "icoon": "pot",
+      "titel": "Harde stoelgang",
+      "zoek": "",
+      "blokken": [
+        {
+          "soort": "ja",
+          "regels": [
+            "Kies volkoren brood, groenten, fruit en peulvruchten.",
+            "Drink genoeg water.",
+            "Wandel elke dag een stukje."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "icoon": "heart",
+      "titel": "Genoeg ijzer",
+      "zoek": "",
+      "blokken": [
+        {
+          "soort": "ja",
+          "regels": [
+            "Vlees, vis, peulvruchten, volkoren en groene groenten.",
+            "Eet er iets met vitamine C bij, zoals paprika of een sinaasappel.",
+            "Een ijzersupplement alleen als de arts het aanraadt."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "icoon": "tree",
+      "titel": "Vegetarisch of veganistisch",
+      "zoek": "",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Vegetarisch kan goed. Let op ijzer en vitamine B12. Eet ze veganistisch, vraag dan begeleiding van een diëtist en laat B12, jodium en vitamine D bekijken."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "icoon": "pot",
+      "titel": "De eerste drie maanden",
+      "zoek": "",
+      "blokken": [
+        {
+          "soort": "ja",
+          "regels": [
+            "Neem koken, boodschappen en de kattenbak over zonder dat ze het moet vragen.",
+            "Drink samen met haar geen alcohol. Dat helpt meer dan je denkt.",
+            "Rook niet in haar buurt, ook niet in de auto.",
+            "Ga mee naar de eerste controle en schrijf de antwoorden op."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "icoon": "foot",
+      "titel": "De middelste maanden",
+      "zoek": "",
+      "blokken": [
+        {
+          "soort": "ja",
+          "regels": [
+            "Voel mee als de baby beweegt en praat ertegen. De baby leert jouw stem kennen.",
+            "Regel mee: opvang, startbedrag, kraamzorg.",
+            "Beweeg samen: wandelen, of samen de oefeningen doen.",
+            "Kijk je vaccinatie tegen kinkhoest na."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "icoon": "bag",
+      "titel": "De laatste maanden",
+      "zoek": "",
+      "blokken": [
+        {
+          "soort": "ja",
+          "regels": [
+            "Til de zware dingen en doe wat bukken vraagt.",
+            "Rijd de route naar het ziekenhuis eens en zet de autostoel vast.",
+            "Leer het geboorteplan kennen. Jij kan het vertellen als zij het even niet kan.",
+            "Hou je telefoon aan en zorg dat iemand je werk kan overnemen."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "icoon": "hand",
+      "titel": "Tijdens de bevalling",
+      "zoek": "",
+      "blokken": [
+        {
+          "soort": "ja",
+          "regels": [
+            "Blijf rustig bij haar. Dat is het belangrijkste.",
+            "Schrijf de tijd tussen de weeën op.",
+            "Adem mee en help haar van houding veranderen.",
+            "Masseer alleen als ze dat wil. Doe ringen en horloge uit.",
+            "Geef water en iets kleins, als de vroedvrouw akkoord is.",
+            "Eet en drink zelf ook."
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "Is ze kortaf tegen je? Neem het niet persoonlijk."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "icoon": "heart",
+      "titel": "Wat zeg je best?",
+      "zoek": "",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Goede vragen en zinnen:"
+          ]
+        },
+        {
+          "soort": "ja",
+          "regels": [
+            "Wil je dat ik luister of dat ik help zoeken?",
+            "Wat kan ik vandaag van je overnemen?",
+            "Je doet dat goed."
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "Liever niet:"
+          ]
+        },
+        {
+          "soort": "nee",
+          "regels": [
+            "Je bent zwanger, niet ziek.",
+            "Mijn moeder had daar nooit last van.",
+            "Mag je dat wel eten? (Kijk eerst zelf in de app.)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "icoon": "tree",
+      "titel": "En jij?",
+      "zoek": "",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Blij, bang of allebei: dat is normaal. Praat met haar, een vriend of een andere vader of moeder. Ook partners kunnen rond een geboorte een depressie krijgen. Slaap je slecht of blijf je somber, ga dan naar je huisarts."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "icoon": "heart",
+      "titel": "Mag je vrijen als je zwanger bent?",
+      "zoek": "",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Ja, bij een gewone zwangerschap. De baby zit goed beschermd in de baarmoeder en voelt er niets van. Vrijen veroorzaakt geen miskraam."
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "Niet vrijen zonder advies van de arts bij:"
+          ]
+        },
+        {
+          "soort": "nee",
+          "regels": [
+            "Bloedverlies of gebroken vliezen",
+            "Een laagliggende placenta",
+            "Dreigende vroeggeboorte of een verkorte baarmoederhals"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "icoon": "moon",
+      "titel": "Minder zin of geen zin",
+      "zoek": "",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Heel gewoon. Moe, misselijk, gevoelige borsten, een ander lichaam of zorgen: het speelt allemaal mee."
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "**Voor de partner:** het gaat niet over jou. Blijf knuffelen zonder dat het ergens toe moet leiden. Vraag wat wel fijn is."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "icoon": "sun",
+      "titel": "Juist meer zin",
+      "zoek": "",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Ook gewoon. Er stroomt meer bloed naar het bekken, en dat kan intenser aanvoelen."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "icoon": "ball",
+      "titel": "Een harde buik na een orgasme",
+      "zoek": "",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Dat kan, zeker later in de zwangerschap. Ga liggen, meestal ontspant de buik vanzelf."
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "**Bel** als het regelmatig wordt, blijft pijn doen, of samengaat met bloed- of vochtverlies."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "icoon": "oil",
+      "titel": "Pijn of bloed bij het vrijen",
+      "zoek": "",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Rustiger, een andere houding of een glijmiddel op waterbasis helpt vaak tegen pijn. Blijft het pijn doen, bespreek het dan met de arts."
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "**Bloedverlies na het vrijen: altijd bellen**, ook bij een beetje."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "icoon": "mat",
+      "titel": "Welke houding is fijn?",
+      "zoek": "",
+      "blokken": [
+        {
+          "soort": "ja",
+          "regels": [
+            "Op de zij, lepeltje lepeltje",
+            "Zij boven: dan bepaalt zij hoe diep en hoe snel",
+            "Op de rand van het bed, met kussens"
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "Met een dikke buik is lang plat op de rug minder aangenaam."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "icoon": "hand",
+      "titel": "De partner durft niet",
+      "zoek": "",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Bang zijn om de baby pijn te doen is heel herkenbaar. Dat kan niet bij gewoon vrijen. Zeg het tegen elkaar, en neem het mee als vraag naar de gynaecoloog."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "icoon": "home",
+      "titel": "Weer vrijen na de bevalling",
+      "zoek": "",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Wacht tot het bloedverlies voorbij is, wonden genezen zijn en zij er zelf klaar voor is. Voor veel koppels duurt dat weken tot maanden. Vruchtbaar worden kan al snel, ook met borstvoeding. Bespreek anticonceptie op de controle na zes weken."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "icoon": "heart",
+      "titel": "Mijn borsten doen pijn",
+      "zoek": "borst borsten tepel tepels gevoelig pijnlijk zwaar spannen",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Ja, dat is heel gewoon, vooral in de eerste maanden. Hormonen maken de borsten zwaarder en gevoeliger. Een zachte beha zonder beugel helpt, ook 's nachts."
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "**Bel** bij een harde, rode of warme plek, koorts, bloed uit de tepel of een knobbel die blijft."
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "**Voor de partner:** vraag eerst of aanraken fijn is. Soms is zelfs een knuffel te veel."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "icoon": "milk",
+      "titel": "Er komt vocht uit mijn borsten",
+      "zoek": "lekken lekt melk vocht tepel borst colostrum druppels",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Dat kan gewoon colostrum zijn, de eerste melk, vaak in de tweede helft van de zwangerschap. Een zoogkompres vangt het op. Niet erin knijpen."
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "**Bel** als het bloederig is of maar uit één borst komt en blijft duren."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "icoon": "oil",
+      "titel": "Meer afscheiding",
+      "zoek": "afscheiding witte verlies slijm onderbroek jeuk vagina geur",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Witte, dunne afscheiding zonder sterke geur is gewoon en neemt vaak toe."
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "**Bel** als ze groen, geel of bloederig is, slecht ruikt, jeukt of brandt, of als je denkt dat het vruchtwater is."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "icoon": "oil",
+      "titel": "Heel vaak plassen",
+      "zoek": "plassen plas urine toilet blaas brandt",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Gewoon, vooral in het begin en op het einde."
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "**Bel** bij pijn of branden, bloed in de urine of koorts. Een blaasontsteking moet behandeld worden."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "icoon": "moon",
+      "titel": "Hoofdpijn",
+      "zoek": "hoofdpijn migraine hoofd",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Komt vaak voor. Drink water, eet iets en rust in een donkere kamer. Vraag de apotheker welke pijnstiller kan. Geen ibuprofen of aspirine op eigen houtje."
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "**Bel meteen** bij plotse of hevige hoofdpijn, of samen met wazig zien, pijn bovenaan de buik of een gezwollen gezicht."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "icoon": "hand",
+      "titel": "Pijn in de rug of het bekken",
+      "zoek": "rug rugpijn bekken bekkenpijn schaambeen onderrug heup pijn",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Heel gewoon: gewrichten worden losser en de houding verandert. Blijf bewegen, slaap met een kussen tussen de knieën en vraag een kinesist als het je hindert."
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "**Bel** als de pijn in golven komt, of samengaat met koorts, bloedverlies of pijn bij het plassen."
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "**Voor de partner:** til de zware dingen en bied een rugmassage aan."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "icoon": "sun",
+      "titel": "Duizelig",
+      "zoek": "duizelig draaierig licht hoofd zwart ogen bloeddruk laag",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Kan door een lagere bloeddruk of te weinig eten. Sta traag op, drink genoeg en ga op je zij liggen."
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "**Bel** bij flauwvallen, hartkloppingen, pijn op de borst of als het vaak terugkomt."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "icoon": "moon",
+      "titel": "Slecht slapen of rare dromen",
+      "zoek": "slapen slaap slapeloos wakker nachtmerrie dromen nacht",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Allebei heel gewoon. Een kussen onder de buik en tussen de knieën helpt, en minder drinken vlak voor het slapen."
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "**Voor de partner:** laat haar overdag gerust een dutje doen."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "icoon": "shoe",
+      "titel": "Kuitkrampen",
+      "zoek": "kramp krampen kuit kuitkramp benen",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Gewoon, vooral 's nachts. Trek de tenen naar je toe en wandel even."
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "**Bel** als één kuit dik, rood, warm of pijnlijk blijft."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "icoon": "hand",
+      "titel": "Jeuk",
+      "zoek": "jeuk jeukt huid handpalmen voetzolen",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Een beetje jeuk op buik en borsten komt door de rekkende huid. Een vette crème helpt."
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "**Bel** bij hevige jeuk, zeker op handpalmen en voetzolen of 's nachts. Dat kan van de lever komen."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "icoon": "tooth",
+      "titel": "Bloedend tandvlees",
+      "zoek": "tandvlees tanden bloeden poetsen",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Gewoon door de hormonen. Blijf goed poetsen en ga naar de tandarts."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "icoon": "sun",
+      "titel": "Verstopte neus of een bloedneus",
+      "zoek": "neus neusbloed verstopt snurken",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Gewoon: de slijmvliezen zwellen op. Een zoutspray helpt."
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "**Bel** als een bloedneus na 15 minuten duwen niet stopt."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "icoon": "ball",
+      "titel": "Aambeien",
+      "zoek": "aambeien aambei anus jeuk",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Komen vaak voor. Eet vezelrijk, drink genoeg en pers niet. Vraag de apotheker een veilige zalf."
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "Bloed bij de stoelgang laat je even nakijken."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "icoon": "heart",
+      "titel": "Ik voel ineens niets meer",
+      "zoek": "geen symptomen klachten weg voel niets misselijk gestopt verdwenen",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Klachten kunnen komen en gaan, en verdwijnen vaak rond week 12. Dat zegt meestal niets over de baby."
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "**Bel** gerust als het je ongerust maakt, en zeker bij bloedverlies of pijn. Later in de zwangerschap: voel je de baby minder bewegen, bel dan meteen."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "icoon": "foot",
+      "titel": "Je ziet nog niets aan mijn buik",
+      "zoek": "buik zien klein zichtbaar groot dikker wanneer",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Bij een eerste kindje wordt de buik vaak pas tussen week 12 en 20 zichtbaar. Elke buik is anders. De arts volgt de groei op."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "icoon": "pill",
+      "titel": "Welke pijnstiller mag?",
+      "zoek": "paracetamol dafalgan pijnstiller medicijn medicatie ibuprofen aspirine nurofen",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Paracetamol is meestal de eerste keuze, zo kort en zo weinig mogelijk. Vraag de dosis aan de arts of apotheker. Geen ibuprofen of ander ontstekingsremmend middel op eigen houtje."
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "Neemt ze aspirine op voorschrift van de arts, dan niet zelf stoppen."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "icoon": "sun",
+      "titel": "Mag ik vliegen?",
+      "zoek": "vliegen vliegtuig reizen vakantie reis",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Bij een gewone zwangerschap meestal wel. Vanaf ongeveer week 28 vragen veel maatschappijen een attest, en op het einde nemen ze je niet meer mee. Wandel onderweg, drink genoeg en bespreek de bestemming met de arts."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "icoon": "car",
+      "titel": "Hoe draag ik de gordel?",
+      "zoek": "auto gordel rijden autogordel",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Het onderste deel onder de buik, over de heupen. Het schuine deel tussen de borsten en naast de buik. Na een botsing altijd laten nakijken, ook zonder pijn."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "icoon": "home",
+      "titel": "Haar verven of de babykamer schilderen",
+      "zoek": "haar verven haarverf nagels verf schilderen kamer",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Haarverf wordt meestal als veilig gezien. Wacht bij twijfel tot na week 12 en verlucht goed. Schilderen: verf op waterbasis, ramen open, en liever de partner. Oude verf niet zelf afschuren, er kan lood in zitten."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "icoon": "heart",
+      "titel": "We maken sneller ruzie",
+      "zoek": "ruzie prikkelbaar boos humeur huilen",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Moe, bang en alles nieuw: dat weegt op jullie allebei. Kies een rustig moment en zeg wat je nodig hebt, niet wat de ander fout doet."
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "Voelt een van jullie zich onveilig thuis, bel dan 1712, of 112 bij gevaar."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "icoon": "heart",
+      "titel": "Ik ben bang voor een miskraam",
+      "zoek": "miskraam bang verliezen kans angst",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Bijna iedereen is daar in het begin mee bezig. Sporten, werken, vrijen of een keer slecht eten veroorzaken er normaal geen."
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "**Bel** bij bloedverlies of hevige buikpijn. Praat over de angst, met elkaar en met de vroedvrouw."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1000,
+      "icoon": "hand",
+      "titel": "Rugmassage",
+      "zoek": "",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Laat haar op haar zij liggen met een kussen tussen de knieën, of voorovergeleund op een stoel zitten. Duw rustig met je duimen naast de wervelkolom, vooral onderaan. Nooit op de wervels zelf."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1001,
+      "icoon": "foot",
+      "titel": "Voetmassage",
+      "zoek": "",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Warme handen, wat olie, zacht kneden van de tenen naar de enkel en verder omhoog. Laat haar voeten daarna hoog rusten. Haar gevoel bepaalt de druk."
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "**Eén kuit dik, rood, warm of pijnlijk?** Niet masseren en meteen een arts bellen: het kan een bloedklonter zijn."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1002,
+      "icoon": "heart",
+      "titel": "Borstmassage",
+      "zoek": "",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Zacht met een vlakke hand mag bij gespannen borsten. Laat de tepels met rust tot de vroedvrouw groen licht geeft, meestal rond week 36 à 37: stimulatie kan samentrekkingen uitlokken."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1003,
+      "icoon": "oil",
+      "titel": "Perineummassage, vanaf week 34",
+      "zoek": "",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Eén à twee keer per week, hooguit 5 minuten. Vaker geeft geen extra bescherming. Was je handen en gebruik een neutrale olie of glijmiddel op waterbasis."
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "Breng één of twee duimen of vingers enkele centimeters in de vagina, druk zacht naar beneden richting anus en beweeg in een U-vorm heen en weer. Rekken mag, pijn niet."
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "**Niet doen** bij bloedverlies, een laagliggende placenta, een verkorte baarmoederhals, gebroken vliezen of een infectie. Vraag het eerst na."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1004,
+      "icoon": "bike",
+      "titel": "Sporten met de praattest",
+      "zoek": "",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Kan ze nog in zinnen praten, dan zit het tempo goed. Een vaste hartslaggrens is er niet. Stevig trainen mag meestal als ze het gewoon was; uitputting en oververhitting niet."
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "Op de hometrainer: ventilator aan, water erbij, geen wedstrijden."
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "**Stop en bel** bij bloedverlies, vochtverlies, duizeligheid, pijn op de borst, regelmatige samentrekkingen of kuitpijn."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1005,
+      "icoon": "ball",
+      "titel": "Haar herstel",
+      "zoek": "",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Rust veel en bouw rustig op met korte wandelingen. Zachte bekkenbodemoefeningen kunnen starten zodra het comfortabel voelt en de vroedvrouw akkoord is."
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "Wacht met lopen en springen tot een bekkenbodemkinesist het herstel bekeken heeft. De controle bij de gynaecoloog volgt rond zes weken."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1006,
+      "icoon": "pot",
+      "titel": "Wat de partner doet",
+      "zoek": "",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Koken, was, bezoek beperken en papierwerk. Luiers, badjes en huid-op-huidcontact zijn ook van jou. Bij borstvoeding: haal water, kussens en de baby."
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "Leg de baby altijd op de rug te slapen, in een eigen bed op jullie kamer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1007,
+      "icoon": "clip",
+      "titel": "Na de geboorte: bel meteen",
+      "zoek": "",
+      "blokken": [
+        {
+          "soort": "tekst",
+          "regels": [
+            "Zwaar bloedverlies (een maandverband per uur of grote klonters), koorts, een rode pijnlijke borst met koorts, een pijnlijke kuit, kortademigheid of zware hoofdpijn."
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "Is één van jullie langer dan twee weken somber of angstig, praat er dan over met de huisarts of vroedvrouw. Bij gedachten aan zelfdoding of om de baby iets aan te doen: meteen 112."
+          ]
+        }
+      ]
+    }
+  ],
+  "secties": {
+    "eersteKeer": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "normaal": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "etenMoeilijk": [
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "partner": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "liefde": [
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+    ],
+    "massage": [
+      1000,
+      1001,
+      1002,
+      1003,
+      1004
+    ],
+    "naGeboorte": [
+      1005,
+      1006,
+      1007
+    ]
+  },
+  "oefeningen": [
+    {
+      "id": "bekken",
+      "titel": "Bekkenbodem",
+      "waarom": "Tegen urineverlies en als steun voor rug en bekken.",
+      "stappen": [
+        "Sluit de spieren alsof je een windje ophoudt en trek ze zacht naar binnen.",
+        "Hou enkele tellen vast. Bouw op naar 6 à 10 tellen.",
+        "Ontspan helemaal voor je opnieuw begint."
+      ],
+      "aantal": "10 keer, elke dag",
+      "tip": "Leer ook goed loslaten: dat is belangrijk voor de bevalling."
+    },
+    {
+      "id": "adem",
+      "titel": "Rustig ademen",
+      "waarom": "Ontspant en bereidt voor op de weeën.",
+      "stappen": [
+        "Ga comfortabel zitten, met een hand op de buik.",
+        "Adem in door de neus en voel de buik opkomen.",
+        "Adem langzaam uit door de mond."
+      ],
+      "aantal": "Een paar minuten, meerdere keren per dag",
+      "tip": "Partner: adem mee. Dan kan je het ook tijdens de bevalling."
+    },
+    {
+      "id": "kat",
+      "titel": "Kattenrug",
+      "waarom": "Maakt een stijve onderrug los.",
+      "stappen": [
+        "Steun op handen en knieën, met de rug recht.",
+        "Maak de rug zacht rond terwijl je uitademt.",
+        "Keer terug tot de rug weer recht is. Niet laten doorhangen."
+      ],
+      "aantal": "8 à 10 keer",
+      "tip": "Pijnlijke polsen? Steun op de onderarmen."
+    },
+    {
+      "id": "squat",
+      "titel": "Opstaan van een stoel",
+      "waarom": "Sterke benen voor de laatste maanden.",
+      "stappen": [
+        "Zet de voeten op heupbreedte voor een stevige stoel.",
+        "Zak rustig tot je de zitting voelt.",
+        "Duw je weer recht en adem uit."
+      ],
+      "aantal": "8 à 12 keer",
+      "tip": "Later in de zwangerschap: hou een tafel vast of ga even echt zitten."
+    },
+    {
+      "id": "muur",
+      "titel": "Duwen tegen de muur",
+      "waarom": "Sterke armen en schouders om de baby te dragen.",
+      "stappen": [
+        "Sta op armlengte van de muur, met de handen op schouderhoogte.",
+        "Buig de ellebogen en breng de borst naar de muur.",
+        "Duw terug, met een recht lichaam."
+      ],
+      "aantal": "8 à 12 keer",
+      "tip": "Wordt de buik groter? Zet de voeten iets dichter bij de muur."
+    },
+    {
+      "id": "zij",
+      "titel": "Been heffen op de zij",
+      "waarom": "Steun voor heupen en bekken.",
+      "stappen": [
+        "Lig op de zij, met het onderste been gebogen.",
+        "Hef het bovenste been tot heuphoogte.",
+        "Laat het traag zakken."
+      ],
+      "aantal": "8 à 12 keer per kant",
+      "tip": "Pijn aan het schaambeen of bekken? Sla deze over en vraag een kinesist."
+    },
+    {
+      "id": "roei",
+      "titel": "Roeien met een elastiek",
+      "waarom": "Tegen een ronde rug en gespannen schouders.",
+      "stappen": [
+        "Maak een elastiek stevig vast en ga recht zitten.",
+        "Trek de ellebogen langs je lichaam naar achter.",
+        "Laat traag terugkomen."
+      ],
+      "aantal": "8 à 12 keer",
+      "tip": "Ideaal tussen het werk door."
+    },
+    {
+      "id": "voet",
+      "titel": "Voeten pompen",
+      "waarom": "Tegen zware benen en kuitkrampen.",
+      "stappen": [
+        "Zit half rechtop, met de benen gestrekt.",
+        "Trek de tenen naar je toe en duw ze weer weg.",
+        "Draai daarna rondjes met de voeten."
+      ],
+      "aantal": "Minstens 10 keer, 3 keer per dag",
+      "tip": "Eén dikke, pijnlijke kuit? Niet oefenen, wel meteen bellen."
+    }
+  ],
+  "voeding": [
+    {
+      "naam": "Gekookt of gebakken vlees",
+      "oordeel": "mag",
+      "uitleg": "Goed doorbakken, zonder roze binnenkant."
+    },
+    {
+      "naam": "Américain, carpaccio, filet pur saignant",
+      "oordeel": "niet",
+      "uitleg": "Rauw vlees kan toxoplasmose of andere infecties geven."
+    },
+    {
+      "naam": "Salami, rauwe ham, chorizo",
+      "oordeel": "niet",
+      "uitleg": "Rauwe vleeswaren. Goed doorverhit, op een pizza bijvoorbeeld, mag wel."
+    },
+    {
+      "naam": "Gekookte ham, kip- of kalkoenfilet",
+      "oordeel": "let",
+      "uitleg": "Vers, koel bewaard en snel opgegeten."
+    },
+    {
+      "naam": "Lever, leverworst en paté",
+      "oordeel": "niet",
+      "uitleg": "Te veel vitamine A."
+    },
+    {
+      "naam": "Wild",
+      "oordeel": "let",
+      "uitleg": "Goed doorbakken en niet vaak. Er kunnen loodresten in zitten."
+    },
+    {
+      "naam": "Zalm, gebakken",
+      "oordeel": "mag",
+      "uitleg": "Vette vis: hooguit twee keer per week."
+    },
+    {
+      "naam": "Kabeljauw, pladijs, koolvis",
+      "oordeel": "mag",
+      "uitleg": "Goed gaar."
+    },
+    {
+      "naam": "Gerookte zalm, forel of makreel",
+      "oordeel": "niet",
+      "uitleg": "Kans op listeria. Goed doorverhit in een ovenschotel mag wel."
+    },
+    {
+      "naam": "Sushi met rauwe vis",
+      "oordeel": "niet",
+      "uitleg": "Sushi met groenten of gare vis kan wel, als ze vers is."
+    },
+    {
+      "naam": "Tonijn",
+      "oordeel": "let",
+      "uitleg": "Bevat kwik. Testaankoop raadt ze af, de Britse NHS laat kleine hoeveelheden toe. Kies liever een andere vis."
+    },
+    {
+      "naam": "Zwaardvis, haai, marlijn, snoek",
+      "oordeel": "niet",
+      "uitleg": "Te veel kwik en andere stoffen."
+    },
+    {
+      "naam": "Mosselen, scampi en garnalen",
+      "oordeel": "let",
+      "uitleg": "Alleen vers en goed gaar."
+    },
+    {
+      "naam": "Oesters",
+      "oordeel": "niet",
+      "uitleg": "Rauwe schelpdieren."
+    },
+    {
+      "naam": "Jonge of belegen kaas",
+      "oordeel": "mag",
+      "uitleg": "Van gepasteuriseerde melk. Kijk op het etiket."
+    },
+    {
+      "naam": "Mozzarella, feta, smeerkaas",
+      "oordeel": "mag",
+      "uitleg": "Als er gepasteuriseerd op staat."
+    },
+    {
+      "naam": "Brie, camembert, blauwe kaas",
+      "oordeel": "niet",
+      "uitleg": "Koud liever niet. Dampend heet uit de oven mag wel."
+    },
+    {
+      "naam": "Kaas van rauwe melk (au lait cru)",
+      "oordeel": "niet",
+      "uitleg": "Kans op listeria. Goed doorverhit mag wel."
+    },
+    {
+      "naam": "Yoghurt, platte kaas, melk",
+      "oordeel": "mag",
+      "uitleg": "Gepasteuriseerd of gesteriliseerd."
+    },
+    {
+      "naam": "Rauwe melk van de boer",
+      "oordeel": "niet",
+      "uitleg": "Eerst koken."
+    },
+    {
+      "naam": "Hardgekookt ei",
+      "oordeel": "mag",
+      "uitleg": "Wit en dooier gestold."
+    },
+    {
+      "naam": "Zachtgekookt ei",
+      "oordeel": "niet",
+      "uitleg": "Kans op salmonella."
+    },
+    {
+      "naam": "Zelfgemaakte mayonaise, tiramisu, chocomousse",
+      "oordeel": "niet",
+      "uitleg": "Vaak met rauw ei."
+    },
+    {
+      "naam": "Mayonaise uit een pot",
+      "oordeel": "mag",
+      "uitleg": "Gemaakt met gepasteuriseerd ei."
+    },
+    {
+      "naam": "Groenten en fruit",
+      "oordeel": "mag",
+      "uitleg": "Goed wassen of schillen, ook voorgesneden stukken."
+    },
+    {
+      "naam": "Voorverpakte sla en broodjes",
+      "oordeel": "let",
+      "uitleg": "Koel bewaren, ruim voor de datum opeten. Sla nog eens wassen."
+    },
+    {
+      "naam": "Kiemgroenten, rauw",
+      "oordeel": "niet",
+      "uitleg": "Bak of kook ze eerst."
+    },
+    {
+      "naam": "Noten en pindakaas",
+      "oordeel": "mag",
+      "uitleg": "Mag, tenzij ze er allergisch voor is."
+    },
+    {
+      "naam": "Restjes",
+      "oordeel": "let",
+      "uitleg": "Snel in de koelkast op 4 graden en dampend heet opwarmen."
+    },
+    {
+      "naam": "Koffie",
+      "oordeel": "let",
+      "uitleg": "Samen hooguit 200 mg cafeïne per dag. Een kop oploskoffie heeft er zo'n 100, filterkoffie vaak meer."
+    },
+    {
+      "naam": "Thee",
+      "oordeel": "let",
+      "uitleg": "Ongeveer 75 mg cafeïne per kop."
+    },
+    {
+      "naam": "Cola",
+      "oordeel": "let",
+      "uitleg": "Ongeveer 40 mg cafeïne per blikje."
+    },
+    {
+      "naam": "Energiedrank",
+      "oordeel": "niet",
+      "uitleg": "Veel cafeïne en andere stimulerende stoffen."
+    },
+    {
+      "naam": "Kruidenthee",
+      "oordeel": "let",
+      "uitleg": "Wissel af, een paar koppen per dag. Liever geen venkel, anijs, kaneel of zoethout."
+    },
+    {
+      "naam": "Zoethout en drop",
+      "oordeel": "niet",
+      "uitleg": "Zoethoutwortel wordt afgeraden."
+    },
+    {
+      "naam": "Alcohol",
+      "oordeel": "niet",
+      "uitleg": "Geen veilige hoeveelheid bekend."
+    },
+    {
+      "naam": "Alcoholvrij bier",
+      "oordeel": "let",
+      "uitleg": "Kies 0,0. Sommige soorten bevatten toch wat alcohol."
+    },
+    {
+      "naam": "Water",
+      "oordeel": "mag",
+      "uitleg": "Ongeveer 1,5 liter per dag, meer bij sport of hitte."
+    },
+    {
+      "naam": "Chocolade",
+      "oordeel": "mag",
+      "uitleg": "Bevat een beetje cafeïne."
+    },
+    {
+      "naam": "Vitamine A of extra supplementen",
+      "oordeel": "niet",
+      "uitleg": "Alleen na advies van arts of apotheker."
+    }
+  ],
+  "eettips": [
+    {
+      "icoon": "egg",
+      "titel": "Kleine hapjes",
+      "uitleg": "Vaak een beetje eten werkt beter dan drie grote maaltijden."
+    },
+    {
+      "icoon": "cup",
+      "titel": "Tel de koffie",
+      "uitleg": "Hooguit 200 mg cafeïne per dag. Twee koppen zit daar al snel aan."
+    },
+    {
+      "icoon": "pot",
+      "titel": "Peulvruchten op tafel",
+      "uitleg": "Linzen, bonen en kikkererwten geven ijzer en vezels."
+    },
+    {
+      "icoon": "tree",
+      "titel": "Kleur op het bord",
+      "uitleg": "Mik op 300 gram groenten. Soep telt mee."
+    },
+    {
+      "icoon": "egg",
+      "titel": "Goed gaar",
+      "uitleg": "Vlees, vis en ei: geen roze of lopende stukken."
+    },
+    {
+      "icoon": "milk",
+      "titel": "Kijk op het etiket",
+      "uitleg": "Kaas en melk: zoek het woord gepasteuriseerd."
+    }
+  ],
+  "perioden": [
+    {
+      "titel": "Eerste drie maanden",
+      "uitleg": "Doe wat ze gewoon was, op haar energie van die dag. Probeer 150 minuten per week, verdeeld in stukjes. Misselijk of moe? Tien minuten wandelen telt ook. Vermijd oververhitting."
+    },
+    {
+      "titel": "Middelste maanden",
+      "uitleg": "Vaak heeft ze nu meer energie. Combineer wandelen, zwemmen of de hometrainer met twee keer per week lichte krachtoefeningen. Oefen niet meer lang plat op de rug."
+    },
+    {
+      "titel": "Laatste maanden",
+      "uitleg": "Rustiger en korter mag. Wandelen, zwemmen en de hometrainer zijn ideaal. Oefen elke dag de ademhaling en het loslaten van de bekkenbodem."
+    }
+  ],
+  "koffer": [
+    {
+      "id": "k-id",
+      "titel": "Identiteitskaarten van jullie allebei"
+    },
+    {
+      "id": "k-med",
+      "titel": "Bloedgroepkaart, medicijnen en attesten"
+    },
+    {
+      "id": "k-plan",
+      "titel": "Geboorteplan"
+    },
+    {
+      "id": "k-hemd",
+      "titel": "Los shirt of nachtkledij, kamerjas, pantoffels"
+    },
+    {
+      "id": "k-onder",
+      "titel": "Ruim ondergoed, maandverband en voedingsbeha"
+    },
+    {
+      "id": "k-toilet",
+      "titel": "Toiletgerief en handdoeken"
+    },
+    {
+      "id": "k-laad",
+      "titel": "Telefoonlader"
+    },
+    {
+      "id": "k-snack",
+      "titel": "Hapjes en drankjes voor jullie allebei"
+    },
+    {
+      "id": "k-baby",
+      "titel": "Babykleertjes maat 50/56, muts en sokjes"
+    },
+    {
+      "id": "k-stoel",
+      "titel": "Autostoeltje, al eens geprobeerd"
+    }
+  ],
+  "fruit": [
+    {
+      "vanaf": 4,
+      "naam": "een maanzaadje",
+      "beeld": "fruit4"
+    },
+    {
+      "vanaf": 5,
+      "naam": "een sesamzaadje",
+      "beeld": "fruit5"
+    },
+    {
+      "vanaf": 6,
+      "naam": "een linze",
+      "beeld": "fruit6"
+    },
+    {
+      "vanaf": 7,
+      "naam": "een blauwe bes",
+      "beeld": "fruit7"
+    },
+    {
+      "vanaf": 8,
+      "naam": "een framboos",
+      "beeld": "fruit8"
+    },
+    {
+      "vanaf": 9,
+      "naam": "een kers",
+      "beeld": "fruit9"
+    },
+    {
+      "vanaf": 10,
+      "naam": "een aardbei",
+      "beeld": "fruit10"
+    },
+    {
+      "vanaf": 11,
+      "naam": "een vijg",
+      "beeld": "fruit11"
+    },
+    {
+      "vanaf": 12,
+      "naam": "een limoen",
+      "beeld": "fruit12"
+    },
+    {
+      "vanaf": 14,
+      "naam": "een citroen",
+      "beeld": "fruit14"
+    },
+    {
+      "vanaf": 15,
+      "naam": "een appel",
+      "beeld": "fruit15"
+    },
+    {
+      "vanaf": 16,
+      "naam": "een avocado",
+      "beeld": "fruit16"
+    },
+    {
+      "vanaf": 18,
+      "naam": "een paprika",
+      "beeld": "fruit18"
+    },
+    {
+      "vanaf": 20,
+      "naam": "een banaan",
+      "beeld": "fruit20"
+    },
+    {
+      "vanaf": 23,
+      "naam": "een grote mango",
+      "beeld": "fruit23"
+    },
+    {
+      "vanaf": 25,
+      "naam": "een maïskolf",
+      "beeld": "fruit25"
+    },
+    {
+      "vanaf": 28,
+      "naam": "een aubergine",
+      "beeld": "fruit28"
+    },
+    {
+      "vanaf": 31,
+      "naam": "een kokosnoot",
+      "beeld": "fruit31"
+    },
+    {
+      "vanaf": 34,
+      "naam": "een ananas",
+      "beeld": "fruit34"
+    },
+    {
+      "vanaf": 37,
+      "naam": "een meloen",
+      "beeld": "fruit37"
+    },
+    {
+      "vanaf": 39,
+      "naam": "een pompoen",
+      "beeld": "fruit39"
+    }
+  ],
+  "stopwoorden": [
+    "ik",
+    "mijn",
+    "mij",
+    "me",
+    "is",
+    "dat",
+    "dit",
+    "het",
+    "de",
+    "een",
+    "en",
+    "of",
+    "ze",
+    "haar",
+    "zij",
+    "hij",
+    "zijn",
+    "we",
+    "wij",
+    "je",
+    "jij",
+    "met",
+    "van",
+    "in",
+    "op",
+    "te",
+    "mag",
+    "kan",
+    "moet",
+    "normaal",
+    "gewoon",
+    "als",
+    "ook",
+    "heb",
+    "heeft",
+    "ben",
+    "bent",
+    "wat",
+    "hoe",
+    "wanneer",
+    "waarom",
+    "er",
+    "om",
+    "bij",
+    "voor",
+    "aan",
+    "nog",
+    "veel",
+    "heel",
+    "erg",
+    "doen",
+    "doet",
+    "zo",
+    "niet",
+    "geen",
+    "zwanger",
+    "zwangerschap",
+    "vrouw",
+    "partner",
+    "man",
+    "vraag"
+  ],
+  "alarm": [
+    {
+      "patroon": "bloed(?!druk|test|afname|groep|neus|armoede)|bloeding",
+      "advies": "Bloedverlies laat je altijd nakijken, ook bij een beetje."
+    },
+    {
+      "patroon": "vruchtwater|vliezen|water (is )?gebroken",
+      "advies": "Vochtverlies of gebroken vliezen: bel altijd."
+    },
+    {
+      "patroon": "(beweeg|beweegt|voel|schop)\\w*[^.]{0,30}(minder|niet|geen|weinig)|(minder|geen|niet)[^.]{0,30}(beweg|beweeg|schop)",
+      "advies": "Voelde ze de baby al bewegen en is dat nu minder? Bel dezelfde dag, ook 's nachts."
+    },
+    {
+      "patroon": "pijn (op|in) (de|mijn|haar) borst(?!en)|kortadem|geen adem|adem(en)? (lukt|gaat) niet|benauwd",
+      "advies": "Pijn op de borst of moeite met ademen: bel 112."
+    },
+    {
+      "patroon": "(hevig|erge?|enorm|ondraaglijk|scherpe?|felle?)\\w*[^.]{0,25}(pijn|kramp)|schouderpijn",
+      "advies": "Hevige pijn: niet afwachten."
+    },
+    {
+      "patroon": "kuit[^.]{0,30}(dik|rood|warm|gezwollen|pijn)|(dik|rode|warme)\\w* kuit",
+      "advies": "Een dikke, rode of pijnlijke kuit kan een bloedklonter zijn."
+    },
+    {
+      "patroon": "wazig|vlekken (voor|zien)|sterretjes",
+      "advies": "Wazig zien kan op een hoge bloeddruk wijzen."
+    },
+    {
+      "patroon": "flauwgevallen|flauwvallen|bewusteloos|stuip",
+      "advies": "Flauwvallen laat je nakijken."
+    },
+    {
+      "patroon": "koorts",
+      "advies": "Koorts die blijft of hoger is dan 38 graden: bel de arts."
+    },
+    {
+      "patroon": "gevallen|val op|botsing|klap",
+      "advies": "Na een val of klap op de buik: laat je nakijken."
+    },
+    {
+      "patroon": "slaat|geslagen|bedreig|mishandel|verkracht|dwingt",
+      "advies": "Voelt iemand zich onveilig? Bel 1712. Bij gevaar 112."
+    }
+  ],
+  "nood": "zelfmoord|zelfdoding|dood wil|wil dood|niet meer leven|uit het leven|mezelf (iets|pijn)|baby (iets|pijn) (aan|te)",
+  "bronnen": [
+    {
+      "naam": "NHS, seks",
+      "url": "https://www.nhs.uk/pregnancy/keeping-well/sex/"
+    },
+    {
+      "naam": "Huisarts en Wetenschap, seks",
+      "url": "https://www.henw.org/system/files/download/10.1007%252Fs12445-020-0963-4.pdf"
+    },
+    {
+      "naam": "Kind en Gezin, voeding",
+      "url": "https://publicaties.vlaanderen.be/view-file/75084"
+    },
+    {
+      "naam": "NHS, voeding",
+      "url": "https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/"
+    },
+    {
+      "naam": "Testaankoop, voeding",
+      "url": "https://www.test-aankoop.be/gezond/baby-kinderen/zwangerschap/dossier/zwangerschap-en-voeding"
+    },
+    {
+      "naam": "UZ Leuven, prenatale kine",
+      "url": "https://www.uzleuven.be/brochure/700877"
+    },
+    {
+      "naam": "UZ Leuven, bevalling",
+      "url": "https://uzleuven.be/nl/brochure/701352"
+    },
+    {
+      "naam": "NHS, bewegen",
+      "url": "https://www.nhs.uk/pregnancy/keeping-well/exercise/"
+    },
+    {
+      "naam": "checklist",
+      "url": "https://publicaties.vlaanderen.be/view-file/60634"
+    },
+    {
+      "naam": "zwangerschapsboekje",
+      "url": "https://publicaties.vlaanderen.be/view-file/80514"
+    },
+    {
+      "naam": "CM geboorteverlof",
+      "url": "https://cm.be/nl/diensten-en-voordelen/geboorteverlof-voor-zelfstandigen"
+    },
+    {
+      "naam": "CM zwangerschap",
+      "url": "https://cm.be/faq-zwanger-geboorte"
+    },
+    {
+      "naam": "perineummassage",
+      "url": "https://www.pregnancybirthbaby.org.au/labour-and-birth/preparing-for-birth/perineal-massage"
+    },
+    {
+      "naam": "sporten",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK582697/"
+    },
+    {
+      "naam": "slaaphouding",
+      "url": "https://www.nhs.uk/pregnancy/common-symptoms/tiredness/"
+    },
+    {
+      "naam": "colostrum",
+      "url": "https://www.dbth.nhs.uk/antenatal-colostrum-harvesting-2/"
+    }
+  ]
+}
