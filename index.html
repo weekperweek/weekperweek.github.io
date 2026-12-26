@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Gratis app voor wie voor het eerst mama of papa wordt.">
+<link rel="icon" href="icoon.png">
+<title>Week per week</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#fef5ef;color:#4a2a20;font:18px/1.55 ui-rounded,-apple-system,"Segoe UI",sans-serif}
+header{background:#f9b5a8;border-radius:0 0 34px 34px;overflow:hidden}
+.in{max-width:860px;margin:0 auto;padding:0 20px}
+header .in{display:grid;grid-template-columns:1.1fr 1fr;gap:24px;align-items:end;padding-top:48px}
+.tekst{align-self:center;padding-bottom:48px}
+h1{font-size:clamp(40px,8vw,64px);line-height:1.02;margin:0 0 14px;font-weight:800;text-wrap:balance}
+header p{font-size:20px;margin:0;max-width:26em}
+header img{display:block;width:100%;height:auto;max-width:340px;margin:0 auto}
+h2{font-size:26px;margin:44px 0 8px}
+p{max-width:36em}
+a{color:#a93f4b}
+footer{padding:44px 0 56px;font-size:16px}
+@media(max-width:620px){header .in{grid-template-columns:1fr;padding-top:36px}.tekst{padding-bottom:0}header img{max-width:250px}}
+</style>
+</head>
+<body>
+<header><div class="in">
+<div class="tekst"><h1>Week per week</h1><p>Voor wie voor het eerst mama of papa wordt. Elke week zie je wat kan, wat je beter laat en hoe je elkaar helpt.</p></div>
+<img src="mama.png" alt="Tekening van een zwangere vrouw die haar buik vasthoudt" width="638" height="950">
+</div></header>
+<main class="in">
+<h2>Gratis en van jullie alleen</h2>
+<p>Geen account, geen reclame, geen tracking. Alles wat je invult, blijft op je iPhone. Lees het in de <a href="privacy.html">privacyverklaring</a>.</p>
+<h2>Hulp nodig?</h2>
+<p>Werkt er iets niet, of klopt er iets niet in de app? Mail naar <span class="post" data-a="weekperweek" data-b="gmail.com">weekperweek (at) gmail (punt) com</span>.</p>
+<p>Voor vragen over je gezondheid bel je je arts of vroedvrouw. In levensgevaar bel je 112.</p>
+</main>
+<footer class="in">Week per week geeft algemene informatie en vervangt geen arts of vroedvrouw.</footer>
+<script>
+document.querySelectorAll('.post').forEach(function(e){var a=e.dataset.a+'\u0040'+e.dataset.b,l=document.createElement('a');l.href='mail'+'to:'+a;l.textContent=a;e.replaceWith(l)});
+</script>
+</body>
+</html>
