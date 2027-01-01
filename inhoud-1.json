@@ -1,5 +1,5 @@
 {
-  "versie": 2027010101,
+  "versie": 2027010103,
   "items": [
     {
       "id": "foliumzuur",
@@ -22,7 +22,7 @@
           "soort": "ja",
           "regels": [
             "Begonnen na de positieve test? Start gewoon vandaag",
-            "Vraag ook naar vitamine D. Kind en Gezin raadt 10 microgram per dag aan, de hele zwangerschap lang"
+            "Vraag ook of ze vitamine D nodig heeft, en hoeveel"
           ]
         }
       ],
@@ -53,7 +53,7 @@
           "soort": "ja",
           "regels": [
             "Kan ze nog praten maar niet meer zingen, dan zit het tempo goed",
-            "Deed ze het al, dan mag ze meestal rustig verder doen"
+            "Liep ze al, dan mag ze meestal rustig verder doen. Nu pas beginnen met lopen is geen goed idee: kies dan wandelen of zwemmen"
           ]
         },
         {
@@ -399,7 +399,7 @@
         {
           "soort": "tekst",
           "regels": [
-            "Vanaf week 28 is inslapen op de zij het veiligst. Op de rug drukt de baarmoeder op grote bloedvaten, en dan krijgt de baby minder bloed."
+            "Vanaf week 28 is inslapen op de zij het veiligst. Op de rug drukt de baarmoeder op grote bloedvaten, en dan kan de baby minder bloed krijgen."
           ]
         },
         {
@@ -852,7 +852,7 @@
         {
           "soort": "tekst",
           "regels": [
-            "Vanaf het tweede trimester drukt de baarmoeder op de rug op een groot bloedvat. Ze kan duizelig worden en de baby krijgt minder bloed."
+            "Vanaf het tweede trimester drukt de baarmoeder op de rug op een groot bloedvat. Ze kan duizelig worden en de baby kan minder bloed krijgen."
           ]
         },
         {
@@ -882,21 +882,27 @@
       "wie": "samen",
       "van": 4,
       "tot": 36,
-      "titel": "Tepelstimulatie en afkolven",
-      "uitleg": "Kan samentrekkingen uitlokken. Wacht tot week 37, en vraag het eerst na.",
+      "titel": "Tepels lang prikkelen of afkolven",
+      "uitleg": "Kort aanraken of strelen mag bij een gewone zwangerschap. Wacht met lang prikkelen en kolven tot week 37.",
       "icoon": "heart",
       "meer": [
         {
           "soort": "tekst",
           "regels": [
-            "Tepels prikkelen maakt oxytocine vrij. Dat hormoon laat ook de baarmoeder samentrekken."
+            "Lang of vaak prikkelen maakt oxytocine vrij. Dat hormoon kan de baarmoeder laten samentrekken."
           ]
         },
         {
           "soort": "ja",
           "regels": [
-            "Gewoon vrijen en knuffelen mag bij een normale zwangerschap",
-            "Wachten met kolven tot week 37, en alleen na overleg"
+            "Gewoon vrijen, knuffelen en de tepels kort strelen mag bij een gewone zwangerschap",
+            "Wacht met kolven tot week 37, en doe het alleen na overleg met de vroedvrouw"
+          ]
+        },
+        {
+          "soort": "let",
+          "regels": [
+            "Bij bloedverlies, een risico op vroeggeboorte of een andere risicozwangerschap: vraag het altijd eerst"
           ]
         },
         {
@@ -926,7 +932,7 @@
         {
           "soort": "tekst",
           "regels": [
-            "Voor week 34 wordt perineummassage afgeraden. Ze kan dan samentrekkingen of irritatie geven, en vroeger beginnen helpt niet beter."
+            "Voor week 34 wordt perineummassage afgeraden. Het is een voorbereiding op de bevalling, dus beginnen in de laatste weken is vroeg genoeg."
           ]
         },
         {
@@ -1066,9 +1072,9 @@
       "soort": "regel",
       "wie": "zij",
       "van": 4,
-      "tot": 14,
+      "tot": 42,
       "titel": "Griepvaccin nagaan",
-      "uitleg": "Vooral als je in de herfst of winter zwanger bent. Vraag het aan de arts.",
+      "uitleg": "Aangeraden als ze in de herfst of winter zwanger is, hoe ver ze ook is.",
       "icoon": "spuit",
       "meer": [
         {
@@ -1083,6 +1089,12 @@
             "Kan in elke fase van de zwangerschap",
             "Beste periode: half oktober tot eind november, later in de winter kan ook nog",
             "Het ziekenfonds betaalt een groot deel terug"
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "Heeft ze een risicozwangerschap of een gezondheidsprobleem? Vraag dan ook naar het coronavaccin."
           ]
         }
       ],
@@ -1445,7 +1457,7 @@
           "soort": "tekst",
           "regels": [
             "Hormonen maken haar lichaam minder gevoelig voor insuline. Soms stijgt de bloedsuiker dan te veel. Je merkt dat meestal niet, daarom wordt iedereen getest.",
-            "Ze drinkt een suikerdrankje en na een uur wordt bloed genomen. Voor de korte test moet ze niet nuchter zijn."
+            "Ze drinkt een suikerdrankje en na een uur wordt bloed genomen. Voor de korte test moet ze meestal niet nuchter zijn. Vraag het vooraf na."
           ]
         },
         {
@@ -1489,7 +1501,7 @@
           "soort": "ja",
           "regels": [
             "Tussen week 24 en 32, bij elke zwangerschap opnieuw",
-            "Het vaccin is gratis bij de huisarts of vroedvrouw",
+            "Het vaccin is gratis als de arts of vroedvrouw het bestelt. Koop je het zelf bij de apotheker, dan betaal je",
             "Partner en grootouders: elke tien jaar een herhaling"
           ]
         }
@@ -1812,7 +1824,7 @@
         {
           "soort": "ja",
           "regels": [
-            "De arts of vroedvrouw neemt een wisser van vagina en anus. Dat is zo gebeurd en doet geen pijn",
+            "De arts of vroedvrouw neemt een wisser van vagina en anus. Dat is zo gebeurd en doet normaal geen pijn",
             "Is de test positief, dan krijgt ze tijdens de bevalling antibiotica"
           ]
         },
@@ -2175,7 +2187,7 @@
         {
           "soort": "tekst",
           "regels": [
-            "Duurt het langer dan twee weken, bel dan de huisarts of vroedvrouw. Bij gedachten aan zelfdoding: meteen 112."
+            "Duurt het langer dan twee weken, bel dan de huisarts of vroedvrouw. Bij gedachten aan zelfdoding: bel gratis 1813, dag en nacht. Is er nu gevaar, bel dan 112."
           ]
         }
       ]
@@ -2408,7 +2420,8 @@
           "regels": [
             "Bloedverlies of gebroken vliezen",
             "Een laagliggende placenta",
-            "Dreigende vroeggeboorte of een verkorte baarmoederhals"
+            "Dreigende vroeggeboorte of een verkorte baarmoederhals",
+            "Meerdere miskramen in het verleden"
           ]
         }
       ]
@@ -2572,7 +2585,7 @@
         {
           "soort": "tekst",
           "regels": [
-            "Dat kan gewoon colostrum zijn, de eerste melk, vaak in de tweede helft van de zwangerschap. Een zoogkompres vangt het op. Niet erin knijpen."
+            "Dat kan gewoon colostrum zijn, de eerste melk, vaak in de tweede helft van de zwangerschap. Een zoogkompres vangt het op. Erin knijpen is niet nodig."
           ]
         },
         {
@@ -2982,7 +2995,19 @@
         {
           "soort": "tekst",
           "regels": [
-            "De borsten zacht masseren met een vlakke hand mag de hele zwangerschap, als zij dat fijn vindt. Sla de tepels over tot week 37: langdurig prikkelen kan weeën opwekken. Vraag daarna eerst aan de vroedvrouw of het mag."
+            "De borsten zacht masseren mag de hele zwangerschap, als zij dat fijn vindt. De tepels kort aanraken of strelen kan bij een gewone zwangerschap geen kwaad."
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "Prikkel de tepels niet lang of vaak vóór week 37, want dat kan weeën opwekken. Wil je dat daarna wel doen, vraag het dan eerst aan de vroedvrouw. Krijgt ze harde buiken, stop dan."
+          ]
+        },
+        {
+          "soort": "tekst",
+          "regels": [
+            "Bij bloedverlies, een risico op vroeggeboorte of een andere risicozwangerschap: vraag het altijd eerst."
           ]
         }
       ]
@@ -3088,13 +3113,13 @@
         {
           "soort": "tekst",
           "regels": [
-            "Zwaar bloedverlies (een maandverband per uur of grote klonters), koorts, een rode pijnlijke borst met koorts, een pijnlijke kuit, kortademigheid of zware hoofdpijn."
+            "Zwaar bloedverlies (een maandverband per uur of grote klonters), koorts, een rode pijnlijke borst met koorts, een pijnlijke kuit, kortademigheid of zware hoofdpijn. Bij heel zwaar bloedverlies, flauwvallen, pijn op de borst of ademnood: bel 112."
           ]
         },
         {
           "soort": "tekst",
           "regels": [
-            "Is één van jullie langer dan twee weken somber of angstig, praat er dan over met de huisarts of vroedvrouw. Bij gedachten aan zelfdoding of om de baby iets aan te doen: meteen 112."
+            "Is één van jullie langer dan twee weken somber of angstig, praat er dan over met de huisarts of vroedvrouw. Bij gedachten aan zelfdoding: bel gratis 1813, dag en nacht. Is er nu gevaar voor haar, jou of de baby, bel dan 112."
           ]
         }
       ]
@@ -3727,7 +3752,7 @@
     },
     {
       "patroon": "(beweeg|beweegt|voel|schop)\\w*[^.]{0,30}(minder|niet|geen|weinig)|(minder|geen|niet)[^.]{0,30}(beweg|beweeg|schop)",
-      "advies": "Voelde ze de baby al bewegen en is dat nu minder? Bel dezelfde dag, ook 's nachts."
+      "advies": "Voelde ze de baby al bewegen en is dat nu minder? Bel meteen, ook 's nachts."
     },
     {
       "patroon": "pijn (op|in) (de|mijn|haar) borst(?!en)|kortadem|geen adem|adem(en)? (lukt|gaat) niet|benauwd",
