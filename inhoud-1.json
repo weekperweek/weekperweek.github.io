@@ -1,5 +1,5 @@
 {
-  "versie": 2026122601,
+  "versie": 2027010101,
   "items": [
     {
       "id": "foliumzuur",
@@ -196,7 +196,7 @@
         {
           "soort": "tekst",
           "regels": [
-            "De buik trekt haar houding naar voren en de gewrichten worden losser. Daardoor krijgen veel vrouwen last van de rug of het bekken."
+            "Door de buik verandert haar houding, en de gewrichten worden losser. Daardoor krijgen veel vrouwen last van de rug of het bekken."
           ]
         },
         {
@@ -333,7 +333,7 @@
           "soort": "let",
           "regels": [
             "Baby's bewegen niet minder op het einde. Dat is een fabel",
-            "Een toestelletje om thuis naar het hartje te luisteren, geeft valse zekerheid"
+            "Een toestelletje om thuis naar het hartje te luisteren geeft valse zekerheid"
           ]
         },
         {
@@ -471,7 +471,7 @@
       "id": "colostrum",
       "soort": "kan",
       "wie": "zij",
-      "van": 36,
+      "van": 37,
       "tot": 42,
       "titel": "Colostrum afkolven met de hand",
       "uitleg": "Alleen na akkoord van de vroedvrouw. Niet bij bloedverlies, een laagliggende placenta of dreigende vroeggeboorte.",
@@ -587,21 +587,21 @@
       "wie": "zij",
       "van": 4,
       "tot": 42,
-      "titel": "Rauw vlees, rauwe ei, rauwe melk",
-      "uitleg": "Ook geen voorverpakte gerookte of rauwe vis. Was groenten en fruit goed.",
+      "titel": "Rauw vlees, rauw ei, rauwe melk",
+      "uitleg": "Ook geen rauwe of gerookte vis. Was groenten en fruit goed.",
       "icoon": "egg",
       "meer": [
         {
           "soort": "tekst",
           "regels": [
-            "Rauw eten kan bacteriën of parasieten bevatten, zoals listeria, salmonella en toxoplasmose. Voor haar vaak een buikgriepje, voor de baby soms gevaarlijk."
+            "In rauw eten kunnen bacteriën of parasieten zitten, zoals listeria, salmonella en toxoplasma. Zij wordt er vaak maar licht ziek van, maar voor de baby kan het gevaarlijk zijn."
           ]
         },
         {
           "soort": "ja",
           "regels": [
             "Vlees, vis en ei goed doorbakken",
-            "Kaas en melk: zoek het woord gepasteuriseerd",
+            "Zoek bij kaas en melk het woord gepasteuriseerd",
             "Groenten, fruit en kruiden goed wassen"
           ]
         },
@@ -610,7 +610,7 @@
           "regels": [
             "Rauwe worst, filet americain, carpaccio, sushi met rauwe vis",
             "Voorverpakte gerookte zalm",
-            "Tiramisu of mayonaise met rauwe ei"
+            "Tiramisu of mayonaise met rauw ei"
           ]
         },
         {
@@ -638,13 +638,13 @@
       "van": 4,
       "tot": 42,
       "titel": "Meer dan 200 mg cafeïne per dag",
-      "uitleg": "Dat zijn ongeveer twee koppen koffie. Cola, thee en chocolade tellen mee.",
+      "uitleg": "Dat zijn ongeveer twee koppen oploskoffie. Cola, thee en chocolade tellen mee.",
       "icoon": "cup",
       "meer": [
         {
           "soort": "tekst",
           "regels": [
-            "Te veel cafeïne hangt samen met een grotere kans op een miskraam. Tot 200 mg per dag geldt als veilig genoeg."
+            "Te veel cafeïne hangt samen met een grotere kans op een miskraam. Hou het daarom op hooguit 200 mg per dag."
           ]
         },
         {
@@ -720,7 +720,7 @@
         {
           "soort": "tekst",
           "regels": [
-            "Stevig bewegen mag, uitputten niet. Haar hart werkt nu al harder, en bij oververhitting of een tekort aan zuurstof stopt het plezier."
+            "Stevig bewegen mag, maar put haar lichaam niet uit. Haar hart werkt nu al harder, en oververhitting is niet goed voor de baby."
           ]
         },
         {
@@ -881,9 +881,9 @@
       "soort": "niet",
       "wie": "samen",
       "van": 4,
-      "tot": 35,
+      "tot": 36,
       "titel": "Tepelstimulatie en afkolven",
-      "uitleg": "Kan samentrekkingen uitlokken. Wacht tot week 36 à 37, in overleg.",
+      "uitleg": "Kan samentrekkingen uitlokken. Wacht tot week 37, en vraag het eerst na.",
       "icoon": "heart",
       "meer": [
         {
@@ -1279,30 +1279,30 @@
       "id": "startbedrag",
       "soort": "regel",
       "wie": "samen",
-      "van": 22,
-      "tot": 32,
+      "van": 26,
+      "tot": 34,
       "titel": "Startbedrag Groeipakket aanvragen",
-      "uitleg": "Zo word je ook aangemeld voor het startgesprek met Kind en Gezin.",
+      "uitleg": "Sinds 1 januari 2027 alleen nog voor jullie eerste kind samen, of bij een meerling.",
       "icoon": "coin",
       "meer": [
         {
           "soort": "tekst",
           "regels": [
-            "Het startbedrag is een eenmalig bedrag van de Vlaamse overheid voor elk kind. Je vraagt het aan bij een uitbetaler van het Groeipakket, vanaf ongeveer vier maanden voor de uitgerekende datum."
+            "Het startbedrag is een eenmalig bedrag van de Vlaamse overheid. Sinds 1 januari 2027 krijg je het alleen nog voor jullie eerste kind samen, of voor elk kind van een meerling."
           ]
         },
         {
           "soort": "ja",
           "regels": [
-            "Kies een uitbetaler, bijvoorbeeld FONS",
-            "Vraag de arts of vroedvrouw een attest met de uitgerekende datum. Dat kan pas na vijf maanden zwangerschap",
-            "Het geld komt ten vroegste twee maanden voor de uitgerekende datum"
+            "Kies een uitbetaler van het Groeipakket, bijvoorbeeld FONS, en vraag het daar aan",
+            "Dat kan zodra ze 180 dagen zwanger is, ongeveer drie maanden voor de uitgerekende datum",
+            "Vraag de arts of vroedvrouw een attest dat ze minstens 180 dagen zwanger is"
           ]
         },
         {
           "soort": "tekst",
           "regels": [
-            "Vergeten? Het kan nog tot vijf jaar na de geboorte."
+            "Vergeten? Het kan nog tot drie jaar na de geboorte."
           ]
         }
       ],
@@ -1310,6 +1310,10 @@
         {
           "naam": "Vlaamse overheid: je verwacht een kind",
           "url": "https://www.vlaanderen.be/vlaams-groeipakket/je-verwacht-een-kind"
+        },
+        {
+          "naam": "Parentia: startbedrag",
+          "url": "https://www.parentia.be/nl/vlaanderen/startbedrag"
         }
       ]
     },
@@ -1527,7 +1531,7 @@
         {
           "soort": "tekst",
           "regels": [
-            "Beide werken goed en worden onder voorwaarden terugbetaald. Bespreek het op tijd met de arts."
+            "Beide werken goed en worden onder voorwaarden terugbetaald. Laat minstens 2 weken tussen het vaccin tegen kinkhoest en dat tegen RSV. Bespreek het op tijd met de arts."
           ]
         }
       ],
@@ -1808,7 +1812,7 @@
         {
           "soort": "ja",
           "regels": [
-            "De arts of vroedvrouw neemt een wisser van vagina en anus. Dat duurt even en doet geen pijn",
+            "De arts of vroedvrouw neemt een wisser van vagina en anus. Dat is zo gebeurd en doet geen pijn",
             "Is de test positief, dan krijgt ze tijdens de bevalling antibiotica"
           ]
         },
@@ -2009,7 +2013,7 @@
         {
           "soort": "tekst",
           "regels": [
-            "Voelt ze iets uit de vagina hangen nadat de vliezen gebroken zijn, bel dan 112."
+            "Zijn de vliezen gebroken en voelt ze iets uit de vagina hangen? Dat kan de navelstreng zijn. Bel meteen 112."
           ]
         }
       ]
@@ -2514,7 +2518,7 @@
         {
           "soort": "tekst",
           "regels": [
-            "Bang zijn om de baby pijn te doen is heel herkenbaar. Dat kan niet bij gewoon vrijen. Zeg het tegen elkaar, en neem het mee als vraag naar de gynaecoloog."
+            "Bang zijn om de baby pijn te doen is heel herkenbaar. Bij gewoon vrijen kan dat niet. Zeg het tegen elkaar, en neem het mee als vraag naar de gynaecoloog."
           ]
         }
       ]
@@ -2978,7 +2982,7 @@
         {
           "soort": "tekst",
           "regels": [
-            "Zacht met een vlakke hand mag bij gespannen borsten. Laat de tepels met rust tot de vroedvrouw groen licht geeft, meestal rond week 36 à 37: stimulatie kan samentrekkingen uitlokken."
+            "De borsten zacht masseren met een vlakke hand mag de hele zwangerschap, als zij dat fijn vindt. Sla de tepels over tot week 37: langdurig prikkelen kan weeën opwekken. Vraag daarna eerst aan de vroedvrouw of het mag."
           ]
         }
       ]
@@ -3018,7 +3022,7 @@
         {
           "soort": "tekst",
           "regels": [
-            "Kan ze nog in zinnen praten, dan zit het tempo goed. Een vaste hartslaggrens is er niet. Stevig trainen mag meestal als ze het gewoon was; uitputting en oververhitting niet."
+            "Kan ze nog in zinnen praten, dan zit het tempo goed. Een vaste hartslaggrens is er niet. Was ze stevig trainen gewoon, dan mag dat meestal nog. Uitputting en oververhitting zijn niet goed."
           ]
         },
         {
@@ -3064,7 +3068,7 @@
         {
           "soort": "tekst",
           "regels": [
-            "Koken, was, bezoek beperken en papierwerk. Luiers, badjes en huid-op-huidcontact zijn ook van jou. Bij borstvoeding: haal water, kussens en de baby."
+            "Kook, doe de was en het papierwerk, en hou het bezoek beperkt. Luiers, badjes en huid-op-huidcontact zijn ook voor jou. Bij borstvoeding: haal water, kussens en de baby."
           ]
         },
         {
@@ -3261,209 +3265,209 @@
     {
       "naam": "Américain, carpaccio, filet pur saignant",
       "oordeel": "niet",
-      "uitleg": "Rauw vlees kan toxoplasmose of andere infecties geven."
+      "uitleg": "In rauw vlees kunnen ziektekiemen zitten, zoals toxoplasma."
     },
     {
       "naam": "Salami, rauwe ham, chorizo",
       "oordeel": "niet",
-      "uitleg": "Rauwe vleeswaren. Goed doorverhit, op een pizza bijvoorbeeld, mag wel."
+      "uitleg": "Dit is rauw vlees, ook al is het gedroogd. Goed doorbakken, bijvoorbeeld op een pizza, mag het wel."
     },
     {
       "naam": "Gekookte ham, kip- of kalkoenfilet",
       "oordeel": "let",
-      "uitleg": "Vers, koel bewaard en snel opgegeten."
+      "uitleg": "Koop kleine hoeveelheden, bewaar ze koel en eet ze snel op."
     },
     {
       "naam": "Lever, leverworst en paté",
       "oordeel": "niet",
-      "uitleg": "Te veel vitamine A."
+      "uitleg": "Er zit te veel vitamine A in. Dat kan schadelijk zijn voor de baby."
     },
     {
       "naam": "Wild",
       "oordeel": "let",
-      "uitleg": "Goed doorbakken en niet vaak. Er kunnen loodresten in zitten."
+      "uitleg": "Bak het goed door en eet het niet vaak. Er kunnen resten van loden kogels in zitten."
     },
     {
       "naam": "Zalm, gebakken",
       "oordeel": "mag",
-      "uitleg": "Vette vis: hooguit twee keer per week."
+      "uitleg": "Goed gaar. Zalm is vette vis: eet die hooguit twee keer per week."
     },
     {
       "naam": "Kabeljauw, pladijs, koolvis",
       "oordeel": "mag",
-      "uitleg": "Goed gaar."
+      "uitleg": "Als de vis goed gaar is."
     },
     {
       "naam": "Gerookte zalm, forel of makreel",
       "oordeel": "niet",
-      "uitleg": "Kans op listeria. Goed doorverhit in een ovenschotel mag wel."
+      "uitleg": "Er kan listeria in zitten. In een ovenschotel, dampend heet, mag het wel."
     },
     {
       "naam": "Sushi met rauwe vis",
       "oordeel": "niet",
-      "uitleg": "Sushi met groenten of gare vis kan wel, als ze vers is."
+      "uitleg": "In rauwe vis kunnen ziektekiemen zitten. Verse sushi met groenten of gare vis mag wel."
     },
     {
       "naam": "Tonijn",
       "oordeel": "let",
-      "uitleg": "Bevat kwik. Testaankoop raadt ze af, de Britse NHS laat kleine hoeveelheden toe. Kies liever een andere vis."
+      "uitleg": "Er zit kwik in. Testaankoop raadt tonijn af, de Britse gezondheidsdienst laat kleine hoeveelheden toe. Kies liever een andere vis."
     },
     {
       "naam": "Zwaardvis, haai, marlijn, snoek",
       "oordeel": "niet",
-      "uitleg": "Te veel kwik en andere stoffen."
+      "uitleg": "Er zit te veel kwik in."
     },
     {
       "naam": "Mosselen, scampi en garnalen",
       "oordeel": "let",
-      "uitleg": "Alleen vers en goed gaar."
+      "uitleg": "Alleen als ze vers en goed gaar zijn."
     },
     {
       "naam": "Oesters",
       "oordeel": "niet",
-      "uitleg": "Rauwe schelpdieren."
+      "uitleg": "Ze worden rauw gegeten en kunnen je ziek maken."
     },
     {
       "naam": "Jonge of belegen kaas",
       "oordeel": "mag",
-      "uitleg": "Van gepasteuriseerde melk. Kijk op het etiket."
+      "uitleg": "Kies kaas van gepasteuriseerde melk. Dat staat op het etiket."
     },
     {
       "naam": "Mozzarella, feta, smeerkaas",
       "oordeel": "mag",
-      "uitleg": "Als er gepasteuriseerd op staat."
+      "uitleg": "Als er op het etiket staat dat de melk gepasteuriseerd is."
     },
     {
       "naam": "Brie, camembert, blauwe kaas",
       "oordeel": "niet",
-      "uitleg": "Koud liever niet. Dampend heet uit de oven mag wel."
+      "uitleg": "Er kan listeria in zitten, ook als de melk gepasteuriseerd is. Dampend heet uit de oven mag wel."
     },
     {
       "naam": "Kaas van rauwe melk (au lait cru)",
       "oordeel": "niet",
-      "uitleg": "Kans op listeria. Goed doorverhit mag wel."
+      "uitleg": "Er kan listeria in zitten. Dampend heet uit de oven mag wel."
     },
     {
       "naam": "Yoghurt, platte kaas, melk",
       "oordeel": "mag",
-      "uitleg": "Gepasteuriseerd of gesteriliseerd."
+      "uitleg": "Als ze gepasteuriseerd of gesteriliseerd zijn. Kijk op het etiket."
     },
     {
       "naam": "Rauwe melk van de boer",
       "oordeel": "niet",
-      "uitleg": "Eerst koken."
+      "uitleg": "Er kunnen ziektekiemen in zitten. Eerst koken, dan mag het wel."
     },
     {
       "naam": "Hardgekookt ei",
       "oordeel": "mag",
-      "uitleg": "Wit en dooier gestold."
+      "uitleg": "Als het wit en de dooier helemaal gestold zijn."
     },
     {
       "naam": "Zachtgekookt ei",
       "oordeel": "niet",
-      "uitleg": "Kans op salmonella."
+      "uitleg": "Er kan salmonella in zitten. Kook of bak het ei tot de dooier hard is."
     },
     {
       "naam": "Zelfgemaakte mayonaise, tiramisu, chocomousse",
       "oordeel": "niet",
-      "uitleg": "Vaak met rauw ei."
+      "uitleg": "Er zit vaak rauw ei in."
     },
     {
       "naam": "Mayonaise uit een pot",
       "oordeel": "mag",
-      "uitleg": "Gemaakt met gepasteuriseerd ei."
+      "uitleg": "Die is gemaakt met gepasteuriseerd ei."
     },
     {
       "naam": "Groenten en fruit",
       "oordeel": "mag",
-      "uitleg": "Goed wassen of schillen, ook voorgesneden stukken."
+      "uitleg": "Was of schil ze goed, ook als ze al gesneden zijn."
     },
     {
       "naam": "Voorverpakte sla en broodjes",
       "oordeel": "let",
-      "uitleg": "Koel bewaren, ruim voor de datum opeten. Sla nog eens wassen."
+      "uitleg": "Bewaar ze koel en eet ze ruim voor de vervaldatum op. Was de sla nog eens."
     },
     {
       "naam": "Kiemgroenten, rauw",
       "oordeel": "niet",
-      "uitleg": "Bak of kook ze eerst."
+      "uitleg": "Er kunnen ziektekiemen in zitten. Goed gebakken of gekookt mogen ze wel."
     },
     {
       "naam": "Noten en pindakaas",
       "oordeel": "mag",
-      "uitleg": "Mag, tenzij ze er allergisch voor is."
+      "uitleg": "Behalve bij een allergie."
     },
     {
       "naam": "Restjes",
       "oordeel": "let",
-      "uitleg": "Snel in de koelkast op 4 graden en dampend heet opwarmen."
+      "uitleg": "Zet ze snel in de koelkast, op 4 graden. Eet ze binnen 2 dagen op en warm ze op tot ze dampen."
     },
     {
       "naam": "Koffie",
       "oordeel": "let",
-      "uitleg": "Samen hooguit 200 mg cafeïne per dag. Een kop oploskoffie heeft er zo'n 100, filterkoffie vaak meer."
+      "uitleg": "Hooguit 200 mg cafeïne per dag, alles samen. In een kop oploskoffie zit ongeveer 100 mg, in filterkoffie vaak meer."
     },
     {
       "naam": "Thee",
       "oordeel": "let",
-      "uitleg": "Ongeveer 75 mg cafeïne per kop."
+      "uitleg": "In een kop zit ongeveer 75 mg cafeïne. Tel die mee."
     },
     {
       "naam": "Cola",
       "oordeel": "let",
-      "uitleg": "Ongeveer 40 mg cafeïne per blikje."
+      "uitleg": "In een blikje zit ongeveer 40 mg cafeïne. Tel die mee."
     },
     {
       "naam": "Energiedrank",
       "oordeel": "niet",
-      "uitleg": "Veel cafeïne en andere stimulerende stoffen."
+      "uitleg": "Er zit veel cafeïne in, en vaak nog andere oppeppende stoffen."
     },
     {
       "naam": "Kruidenthee",
       "oordeel": "let",
-      "uitleg": "Wissel af, een paar koppen per dag. Liever geen venkel, anijs, kaneel of zoethout."
+      "uitleg": "Drink er hooguit een paar koppen per dag van en wissel af. Liever geen venkel, anijs, kaneel of zoethout."
     },
     {
       "naam": "Zoethout en drop",
       "oordeel": "niet",
-      "uitleg": "Zoethoutwortel wordt afgeraden."
+      "uitleg": "Zoethout kan schadelijk zijn voor de baby. In echte drop zit het ook."
     },
     {
       "naam": "Alcohol",
       "oordeel": "niet",
-      "uitleg": "Geen veilige hoeveelheid bekend."
+      "uitleg": "Er is geen hoeveelheid waarvan we zeker weten dat ze veilig is."
     },
     {
       "naam": "Alcoholvrij bier",
       "oordeel": "let",
-      "uitleg": "Kies 0,0. Sommige soorten bevatten toch wat alcohol."
+      "uitleg": "Kies bier met 0,0 op het etiket. In sommige soorten zit toch een beetje alcohol."
     },
     {
       "naam": "Water",
       "oordeel": "mag",
-      "uitleg": "Ongeveer 1,5 liter per dag, meer bij sport of hitte."
+      "uitleg": "Drink ongeveer 1,5 liter per dag, en meer bij sport of warm weer."
     },
     {
       "naam": "Chocolade",
       "oordeel": "mag",
-      "uitleg": "Bevat een beetje cafeïne."
+      "uitleg": "Er zit een beetje cafeïne in."
     },
     {
       "naam": "Vitamine A of extra supplementen",
       "oordeel": "niet",
-      "uitleg": "Alleen na advies van arts of apotheker."
+      "uitleg": "Alleen als de arts of apotheker het aanraadt. Foliumzuur en vitamine D mogen wel."
     }
   ],
   "eettips": [
     {
       "icoon": "egg",
       "titel": "Kleine hapjes",
-      "uitleg": "Vaak een beetje eten werkt beter dan drie grote maaltijden."
+      "uitleg": "Vaak een klein beetje eten lukt meestal beter dan drie grote maaltijden."
     },
     {
       "icoon": "cup",
       "titel": "Tel de koffie",
-      "uitleg": "Hooguit 200 mg cafeïne per dag. Twee koppen zit daar al snel aan."
+      "uitleg": "Hooguit 200 mg cafeïne per dag. Met twee koppen koffie zit je daar al snel aan."
     },
     {
       "icoon": "pot",
@@ -3478,12 +3482,12 @@
     {
       "icoon": "egg",
       "titel": "Goed gaar",
-      "uitleg": "Vlees, vis en ei: geen roze of lopende stukken."
+      "uitleg": "Bak vlees en vis door en door. De dooier van een ei moet hard zijn."
     },
     {
       "icoon": "milk",
       "titel": "Kijk op het etiket",
-      "uitleg": "Kaas en melk: zoek het woord gepasteuriseerd."
+      "uitleg": "Zoek bij kaas en melk het woord gepasteuriseerd."
     }
   ],
   "perioden": [
